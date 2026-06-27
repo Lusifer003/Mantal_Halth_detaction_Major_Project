@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0e9238a8.css",
+    "main.js": "/static/js/main.3085bfa3.js",
+    "static/media/self-help.png": "/static/media/self-help.dda15916f4813dd5254e.png",
+    "static/media/mental-health.png": "/static/media/mental-health.ad79ccca4a25d0fc2461.png",
+    "index.html": "/index.html",
+    "main.0e9238a8.css.map": "/static/css/main.0e9238a8.css.map",
+    "main.3085bfa3.js.map": "/static/js/main.3085bfa3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0e9238a8.css",
+    "static/js/main.3085bfa3.js"
+  ]
+}

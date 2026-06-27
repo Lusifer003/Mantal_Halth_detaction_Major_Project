@@ -1,0 +1,1260 @@
+﻿Sr_no,Age,Gender,family_history,work_interfere,no_employees,remote_work,tech_company,benefits,care_options,wellness_program,seek_help,anonymity,leave,mental_health_consequence,phys_health_consequence,coworkers,supervisor,mental_health_interview,phys_health_interview,mental_vs_physical,obs_consequence,treatment
+1,37,Female,No,Often,Not Applicable,No,Yes,Yes,No,No,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+2,44,Male,No,Rarely,More than 1000,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,No
+3,32,Male,No,Rarely,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,Yes,Yes,No,No,No
+4,31,Male,Yes,Often,1 to 50,No,Yes,No,Yes,No,No,No,SomeWhat Easy,Yes,Yes,Some Of Them,No,May Be,May Be,No,Yes,Yes
+5,31,Male,No,Never,51 to 200,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,Yes,Yes,Don't Know,No,No
+6,33,Male,Yes,Sometimes,Not Applicable,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,Don't Know,No,No
+7,35,Female,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,No,SomeWhat Easy,May Be,May Be,Some Of Them,No,No,No,Don't Know,No,Yes
+8,39,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Don't Know,No,No,No,No,No,No,No,No,No
+9,42,Female,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,No,No,No,Very Difficult,May Be,No,Yes,Yes,No,May Be,No,No,Yes
+10,23,Male,No,Never,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+11,31,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+12,29,Male,No,Never,51 to 200,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,Yes,Yes,Don't Know,No,No
+13,42,Female,Yes,Sometimes,1 to 50,No,No,Yes,Yes,No,No,Don't Know,SomeWhat Easy,Yes,Yes,Yes,Yes,May Be,May Be,No,Yes,Yes
+14,36,Male,Yes,Never,201 to 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,No,Don't Know,No,No
+15,27,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,Yes,Yes,No,No
+16,29,Female,Yes,Rarely,1 to 50,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Some Of Them,May Be,May Be,Don't Know,No,Yes
+17,23,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,May Be,No,Some Of Them,No,May Be,May Be,No,No,Yes
+18,32,Male,No,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,No,No,Yes
+19,46,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,No,Yes,Don't Know,Yes,Very Easy,No,No,Yes,Yes,No,Yes,Yes,Yes,No
+20,36,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,Yes,No,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+21,29,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,No,No,No,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,No,No,No,Yes
+22,31,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+23,46,Male,No,Often,1 to 50,Yes,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,No,No,Yes
+24,41,Male,No,Never,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,Yes,Don't Know,No,Yes
+25,33,Male,Yes,Rarely,1 to 50,No,Yes,Yes,No,Don't Know,Yes,Yes,Don't Know,No,No,Yes,Yes,No,Yes,Don't Know,No,Yes
+26,35,Male,Yes,Sometimes,More than 1000,No,No,Yes,Yes,No,Don't Know,No,Very Easy,Yes,No,Some Of Them,Yes,No,Yes,No,No,Yes
+27,33,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,No,Don't Know,No,No
+28,35,Female,Yes,Rarely,Not Applicable,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+29,34,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,No,No,No,No,No,Yes
+30,37,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,May Be,Some Of Them,No,No,May Be,No,No,No
+31,32,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,Yes,Yes,Some Of Them,Some Of Them,No,May Be,No,No,No
+32,31,Male,Yes,Rarely,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,Yes,No,No,No,No,No,No,Yes,No
+33,30,Male,Yes,Sometimes,201 to 1000,Yes,Yes,Don't Know,No,No,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,Yes,Don't Know,No,Yes
+34,42,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,May Be,No,Some Of Them,Some Of Them,May Be,Yes,Don't Know,No,Yes
+35,40,Female,No,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Yes,No,Yes
+36,27,Male,No,Rarely,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Very Easy,No,No,Yes,Yes,May Be,May Be,Don't Know,No,Yes
+37,29,Male,No,Rarely,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Easy,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,No
+38,38,Male,No,Sometimes,51 to 200,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+39,50,Male,No,Sometimes,51 to 200,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+40,35,Male,No,Rarely,More than 1000,Yes,Yes,Yes,Yes,No,Yes,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+41,24,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,Yes,No,Yes,Yes
+42,35,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,No,Don't Know,Yes,Don't Know,SomeWhat Easy,Yes,Yes,Some Of Them,No,No,May Be,Don't Know,No,No
+43,27,Male,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Difficult,May Be,No,Some Of Them,No,No,No,Yes,No,Yes
+44,18,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,No,Some Of Them,No,No,No,No,No
+45,30,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,No,No,No,May Be,Don't Know,No,Yes
+46,38,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+47,28,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,May Be,Some Of Them,Yes,May Be,Yes,Don't Know,No,No
+48,34,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,May Be,Yes,Don't Know,No,No
+49,26,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,Yes,No,Don't Know,Don't Know,No,No,Yes,Yes,No,No,Yes,No,No
+50,30,Male,Yes,Rarely,1 to 50,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+51,22,Male,Yes,Often,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Difficult,May Be,No,No,No,No,May Be,Don't Know,No,Yes
+52,33,Male,No,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+53,31,Male,No,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+54,32,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,No
+55,28,Male,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,No,No,No,May Be,Don't Know,No,No
+56,27,Male,Yes,Rarely,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,No,No,No,No,No,Don't Know,No,Yes
+57,32,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,No
+58,24,Male,Yes,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,May Be,Some Of Them,Yes,Yes,Yes,No,No,Yes
+59,26,Male,No,Sometimes,1 to 50,No,No,No,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,No
+60,33,Male,Yes,Often,Not Applicable,Yes,Yes,Don't Know,No,No,No,No,SomeWhat Easy,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+61,44,Male,Yes,Sometimes,More than 1000,No,No,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,May Be,Don't Know,Yes,Yes
+62,26,Female,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,Yes,Yes,Yes,Very Easy,No,No,Yes,Yes,May Be,Yes,Yes,No,Yes
+63,27,Male,No,Never,51 to 200,No,Yes,Yes,No,No,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+64,26,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Very Easy,Yes,No,No,No,No,No,No,Yes,No
+65,35,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+66,40,Male,Yes,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,No,No,Yes,No
+67,23,Female,Yes,Often,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+68,36,Male,No,Sometimes,51 to 200,Yes,Yes,Yes,No,Don't Know,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,May Be,Yes,Yes,No,No
+69,31,Female,No,Sometimes,1 to 50,Yes,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,No
+70,34,Male,No,Rarely,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+71,28,Male,No,Never,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+72,34,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+73,23,Other,No,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,May Be,No,Yes,Yes,No,No,No,No,No
+74,38,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,Don't Know,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,No
+75,33,Male,No,Never,More than 1000,No,Yes,Don't Know,No,Yes,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+76,19,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,No,SomeWhat Easy,Yes,No,No,No,No,May Be,No,No,No
+77,25,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,No,No,Yes,Yes,May Be,Yes,Yes,No,No
+78,31,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+79,32,Male,Yes,Sometimes,1 to 50,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,Yes,No,No,Yes
+80,28,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,May Be,Yes,Yes,No,No
+81,38,Male,Yes,Sometimes,51 to 200,Yes,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,No,No,Yes,Some Of Them,May Be,May Be,Yes,No,No
+82,23,Male,No,Never,1 to 50,No,Yes,Yes,No,Yes,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+83,30,Male,No,Never,1 to 50,No,No,No,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,No,No,No
+84,27,Other,No,Often,Not Applicable,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,May Be,May Be,Some Of Them,Yes,No,May Be,Yes,No,Yes
+85,33,Male,Yes,Never,More than 1000,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,May Be,No,No,No
+86,31,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,No,No,No
+87,39,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Difficult,May Be,No,Some Of Them,No,No,May Be,No,Yes,Yes
+88,34,Female,Yes,Rarely,201 to 1000,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+89,29,Female,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+90,32,Male,No,Sometimes,201 to 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+91,31,Male,No,Never,201 to 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+92,40,Male,No,Sometimes,1 to 50,No,Yes,No,Yes,No,No,Yes,Very Difficult,No,No,Yes,Yes,Yes,Yes,No,No,Yes
+93,34,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,No
+94,18,Other,No,Sometimes,1 to 50,Yes,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,Yes,Yes,Don't Know,No,No
+95,25,Female,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,Yes
+96,29,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,No,No,No
+97,24,Male,Yes,Rarely,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,No,No,May Be,Don't Know,No,No
+98,31,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,Yes,No,No,Yes
+99,33,Other,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,No,No,Yes
+100,30,Male,No,Often,Not Applicable,No,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+101,26,Female,Yes,Sometimes,1 to 50,No,No,No,Yes,No,No,No,Very Difficult,Yes,No,No,No,No,May Be,No,Yes,Yes
+102,44,Female,No,Never,51 to 200,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,No,Some Of Them,No,No,Don't Know,No,No
+103,25,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+104,33,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+105,29,Male,No,Never,More than 1000,No,Yes,Yes,No,Yes,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+106,35,Male,Yes,Rarely,Not Applicable,No,Yes,Yes,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+107,35,Male,Yes,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,No,No,Yes
+108,28,Male,Yes,Rarely,Not Applicable,No,Yes,No,No,No,No,No,Don't Know,May Be,No,Yes,Yes,No,No,Don't Know,Yes,Yes
+109,34,Male,Yes,Never,Not Applicable,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,No
+110,32,Male,No,Sometimes,1 to 50,No,Yes,Yes,No,Yes,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+111,22,Male,No,Sometimes,201 to 1000,No,Yes,Yes,Yes,No,Don't Know,Yes,Don't Know,Yes,No,No,No,No,Yes,No,No,Yes
+112,28,Male,No,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,Yes
+113,45,Male,Yes,Rarely,Not Applicable,Yes,Yes,Yes,Yes,No,Yes,Yes,Very Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+114,32,Male,No,Never,51 to 200,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+115,28,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,No
+116,26,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,Yes,No
+117,21,Male,No,Often,Not Applicable,Yes,No,No,Yes,No,No,Yes,Very Difficult,Yes,No,Some Of Them,Yes,No,May Be,No,No,No
+118,27,Male,No,Rarely,Not Applicable,No,No,Yes,Yes,Yes,Yes,Yes,Very Easy,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,No
+119,18,Male,No,Rarely,Not Applicable,Yes,Yes,No,No,No,No,Yes,Very Easy,No,No,Some Of Them,No,No,No,Don't Know,No,Yes
+120,35,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+121,29,Male,No,Never,More than 1000,No,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,Yes,Yes,No,No,No,No,Don't Know,No,No
+122,25,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+123,33,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Yes,Very Easy,No,No,Yes,Yes,No,May Be,Yes,No,Yes
+124,36,Male,No,Often,Not Applicable,No,Yes,Yes,No,No,No,Yes,Don't Know,May Be,No,No,No,No,No,Don't Know,No,No
+125,27,Male,No,Never,51 to 200,No,No,Yes,No,No,No,Don't Know,Very Difficult,May Be,No,Some Of Them,Yes,No,May Be,No,Yes,Yes
+126,27,Male,Yes,Never,201 to 1000,No,Yes,Yes,No,Yes,Yes,Yes,Don't Know,Yes,No,Some Of Them,No,No,Yes,Don't Know,No,No
+127,27,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+128,32,Male,No,Rarely,51 to 200,No,Yes,Yes,Yes,No,Yes,Yes,Don't Know,Yes,No,No,Yes,No,No,Don't Know,No,Yes
+129,31,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,No,No,No,No,Yes,No,No
+130,19,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,Yes,Some Of Them,No,No,No,Don't Know,No,Yes
+131,33,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,Don't Know,Very Easy,May Be,No,Yes,Some Of Them,No,Yes,No,No,Yes
+132,32,Male,No,Rarely,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Very Difficult,May Be,No,Yes,Some Of Them,No,Yes,Don't Know,No,No
+133,27,Male,No,Never,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,Don't Know,No,No
+134,38,Male,No,Sometimes,1 to 50,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,Yes,No,No,No
+135,24,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,Yes
+136,39,Male,No,Never,1 to 50,No,No,No,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,No
+137,28,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+138,39,Male,No,Often,More than 1000,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,No,Don't Know,No,Yes
+139,29,Female,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+140,22,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+141,38,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+142,37,Male,No,Sometimes,More than 1000,No,No,No,Yes,Yes,Yes,Yes,Very Difficult,Yes,Yes,Some Of Them,No,No,May Be,Yes,No,Yes
+143,35,Male,No,Never,1 to 50,Yes,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,No,No,May Be,Don't Know,No,No
+144,76,Male,No,Sometimes,More than 1000,Yes,No,Yes,No,Don't Know,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+145,30,Female,Yes,Sometimes,More than 1000,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+146,37,Male,Yes,Rarely,51 to 200,No,No,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,May Be,May Be,Don't Know,No,Yes
+147,24,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,Yes,Don't Know,May Be,May Be,No,Some Of Them,No,No,Don't Know,No,No
+148,23,Male,No,Sometimes,Not Applicable,No,No,No,No,No,No,No,SomeWhat Easy,Yes,Yes,No,No,No,No,No,No,No
+149,30,Male,No,Rarely,51 to 200,No,Yes,No,Yes,Yes,Yes,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,No,No,Yes,Yes
+150,29,Female,No,Sometimes,51 to 200,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,No
+151,19,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+152,32,Male,Yes,Never,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+153,28,Male,No,Rarely,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,May Be,Yes,Yes,No,No
+154,36,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+155,37,Male,Yes,Rarely,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,Yes,May Be,Some Of Them,No,No,Yes,No,Yes,Yes
+156,25,Male,Yes,Sometimes,1 to 50,No,No,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+157,27,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,No,Some Of Them,No,May Be,Don't Know,No,Yes
+158,26,Male,No,Often,1 to 50,No,No,Don't Know,No,No,No,Don't Know,Don't Know,Yes,May Be,Some Of Them,Yes,No,May Be,No,No,No
+159,27,Male,No,Rarely,1 to 50,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Don't Know,Yes,Yes
+160,25,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,No,No,No,Don't Know,Yes,Yes
+161,36,Male,No,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,Yes
+162,25,Female,Yes,Sometimes,201 to 1000,No,Yes,Yes,No,No,No,Don't Know,Don't Know,Yes,Yes,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+163,31,Male,No,Never,More than 1000,No,Yes,Yes,No,No,Yes,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+164,26,Male,Yes,Rarely,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,No
+165,33,Female,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,Yes,Yes,Yes,Very Difficult,No,No,Some Of Them,Yes,No,Yes,Yes,No,Yes
+166,27,Other,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,No,No
+167,34,Male,No,Never,1 to 50,No,Yes,No,No,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+168,42,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Very Difficult,May Be,No,Yes,Yes,No,May Be,No,No,No
+169,23,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,No,No,No,No,May Be,No,No,No
+170,24,Male,No,Rarely,51 to 200,No,Yes,Don't Know,No,Yes,Don't Know,Don't Know,Very Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+171,26,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Don't Know,Don't Know,Yes,SomeWhat Easy,No,No,Yes,Yes,No,No,Don't Know,No,Yes
+172,31,Male,No,Often,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,Yes
+173,22,Male,No,Never,More than 1000,No,Yes,Don't Know,No,No,No,Don't Know,Very Difficult,Yes,May Be,No,No,May Be,May Be,No,No,Yes
+174,23,Female,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,No,May Be,Yes,No,No
+175,34,Female,Yes,Sometimes,More than 1000,No,No,Yes,Yes,Yes,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,No,No,Yes
+176,31,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,No
+177,28,Male,No,Sometimes,51 to 200,No,No,No,No,No,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,No
+178,32,Female,No,Often,Not Applicable,Yes,Yes,Yes,No,Don't Know,Don't Know,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,Yes,Yes
+179,45,Female,No,Sometimes,Not Applicable,No,Yes,Yes,No,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+180,33,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,No,May Be,Don't Know,No,No
+181,29,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,No,Don't Know,May Be,May Be,No,Yes,May Be,Yes,No,No,No
+182,26,Female,No,Sometimes,Not Applicable,No,No,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+183,28,Female,No,Never,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Don't Know,No,No
+184,45,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,Yes,Yes,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+185,43,Male,Yes,Often,More than 1000,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Very Difficult,Yes,May Be,No,No,No,No,No,No,Yes
+186,37,Male,No,Sometimes,201 to 1000,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,Yes,No,Some Of Them,No,May Be,Yes,No,No,No
+187,24,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,May Be,Yes,Yes,No,No
+188,26,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,No,No,May Be,Yes,No,No
+189,23,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,No
+190,35,Female,Yes,Never,More than 1000,No,Yes,Yes,No,Don't Know,No,Yes,SomeWhat Easy,May Be,No,No,No,No,No,Don't Know,No,Yes
+191,38,Female,Yes,Often,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,Yes
+192,28,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,No,No,May Be,No,No,Yes
+193,28,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,No
+194,35,Male,No,Rarely,Not Applicable,No,Yes,No,No,No,No,Yes,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+195,32,Female,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,Yes,Some Of Them,No,No,No,No,Yes,No
+196,31,Male,Yes,Never,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+197,35,Female,No,Never,201 to 1000,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,No,Don't Know,No,No
+198,26,Male,No,Rarely,More than 1000,No,Yes,Yes,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,No,No,No
+199,27,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+200,28,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,May Be,Don't Know,No,Yes
+201,27,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+202,34,Female,No,Sometimes,201 to 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Yes,No,Yes
+203,41,Male,No,Often,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Difficult,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,Yes
+204,37,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Very Difficult,Yes,No,No,No,No,Yes,Don't Know,No,No
+205,34,Male,Yes,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,No,No,Yes,No,No
+206,32,Male,Yes,Sometimes,51 to 200,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,No,No,No,No,No,Yes,Yes
+207,21,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,Yes
+208,30,Male,No,Often,1 to 50,No,Yes,No,Yes,No,No,Yes,SomeWhat Easy,May Be,No,Yes,Yes,No,May Be,Don't Know,No,Yes
+209,24,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+210,26,Male,No,Sometimes,51 to 200,No,Yes,No,No,No,No,No,Very Easy,Yes,May Be,No,No,No,May Be,Don't Know,No,No
+211,40,Female,No,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+212,37,Male,Yes,Sometimes,1 to 50,No,No,No,No,No,No,Don't Know,Don't Know,Yes,May Be,Some Of Them,Yes,No,May Be,Don't Know,No,No
+213,26,Male,No,Often,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+214,32,Female,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,No,Don't Know,Yes,May Be,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+215,32,Female,No,Sometimes,51 to 200,No,No,Yes,Yes,Don't Know,Don't Know,Yes,Very Easy,No,No,Yes,Yes,No,Yes,Yes,No,Yes
+216,27,Female,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Very Difficult,No,No,Some Of Them,No,No,No,Don't Know,No,Yes
+217,30,Male,No,Often,Not Applicable,Yes,Yes,Yes,Yes,No,No,Yes,Very Difficult,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,Yes
+218,31,Male,No,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,Don't Know,Yes,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Yes,No,No
+219,29,Female,No,Never,201 to 1000,No,No,Yes,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,No,Don't Know,No,Yes
+220,41,Male,No,Sometimes,1 to 50,No,Yes,Yes,No,No,No,Don't Know,Very Easy,Yes,No,No,Some Of Them,No,No,Don't Know,No,No
+221,34,Female,No,Sometimes,Not Applicable,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+222,33,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,Yes,Yes,Don't Know,No,No
+223,28,Male,No,Rarely,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+224,28,Male,No,Sometimes,More than 1000,No,Yes,No,Yes,No,No,Yes,Very Difficult,Yes,No,No,Some Of Them,No,No,No,No,Yes
+225,23,Male,No,Never,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,No,Yes,No,Yes,Yes,No,No
+226,24,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,Don't Know,No,Yes,Very Easy,No,No,Yes,Yes,May Be,Yes,Yes,No,No
+227,32,Male,No,Rarely,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Very Difficult,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+228,34,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Yes,Yes,Don't Know,SomeWhat Easy,Yes,Yes,No,No,No,May Be,Yes,No,No
+229,24,Male,No,Never,Not Applicable,No,Yes,Yes,No,No,Don't Know,Don't Know,Very Easy,May Be,No,Some Of Them,No,May Be,May Be,Yes,No,No
+230,26,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Yes,No,Yes
+231,36,Male,No,Sometimes,1 to 50,No,Yes,Yes,No,No,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,Yes
+232,41,Male,No,Rarely,201 to 1000,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,May Be,May Be,No,No,Yes
+233,38,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Difficult,Yes,No,No,No,No,May Be,No,No,Yes
+234,38,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,No,May Be,No,No,No
+235,30,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Yes,No,No
+236,25,Male,No,Never,1 to 50,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,No,No,No,May Be,No,No,No
+237,37,Male,Yes,Often,1 to 50,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+238,34,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,Yes,No,Yes,No
+239,37,Female,Yes,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,Yes
+240,28,Female,Yes,Sometimes,Not Applicable,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,No,No,Yes,Yes
+241,22,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,No,No,No
+242,34,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+243,33,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+244,25,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,Yes,No,No,No
+245,27,Male,No,Never,More than 1000,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+246,40,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,Yes,May Be,No,No,No,May Be,No,Yes,Yes
+247,21,Male,No,Often,Not Applicable,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,Yes
+248,29,Male,No,Sometimes,Not Applicable,No,No,No,No,No,No,Yes,Very Easy,No,No,Yes,Yes,May Be,Yes,Yes,No,No
+249,32,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,No,Yes,Don't Know,No,Yes
+250,29,Female,Yes,Rarely,201 to 1000,Yes,No,Yes,Yes,Yes,Don't Know,Yes,Don't Know,May Be,No,Some Of Them,No,May Be,Yes,Don't Know,No,Yes
+251,23,Male,Yes,Sometimes,1 to 50,Yes,No,Don't Know,No,No,Don't Know,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,Yes,Yes,No,Yes
+252,28,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,No,No,Don't Know,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Yes,Yes,No
+253,31,Male,Yes,Rarely,51 to 200,Yes,Yes,Yes,Yes,Yes,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+254,27,Male,No,Sometimes,51 to 200,No,No,Don't Know,No,Don't Know,Don't Know,No,Very Easy,May Be,May Be,Yes,Yes,No,No,Don't Know,No,No
+255,24,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,Don't Know,No,No
+256,29,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,No,No,No,No,May Be,Don't Know,No,No
+257,23,Female,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Yes,No,Yes
+258,42,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,Yes,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+259,24,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,Yes,No,No,No
+260,25,Male,Yes,Often,Not Applicable,No,Yes,No,Yes,No,No,No,Very Difficult,Yes,May Be,No,No,No,Yes,No,Yes,Yes
+261,27,Female,No,Rarely,Not Applicable,No,Yes,Yes,No,No,No,Yes,Don't Know,May Be,May Be,Yes,No,No,May Be,Don't Know,No,Yes
+262,27,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,No,Very Difficult,Yes,Yes,Some Of Them,Some Of Them,No,May Be,No,No,No
+263,30,Male,No,Sometimes,51 to 200,Yes,Yes,Yes,Yes,No,Yes,Yes,Don't Know,No,No,Yes,Yes,May Be,No,Yes,No,Yes
+264,29,Male,Yes,Rarely,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Difficult,May Be,No,Some Of Them,Some Of Them,No,Yes,No,No,Yes
+265,43,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Yes,Yes,Yes,Yes,Don't Know,No,No
+266,32,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+267,41,Male,No,Sometimes,1 to 50,Yes,Yes,Yes,Yes,Don't Know,No,Don't Know,Very Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+268,32,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,May Be,May Be,Yes,Some Of Them,May Be,May Be,Don't Know,Yes,Yes
+269,37,Female,Yes,Often,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+270,32,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,No,No,Don't Know,No,No
+271,30,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+272,23,Female,Yes,Never,51 to 200,No,No,Yes,No,Don't Know,Don't Know,Yes,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+273,30,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+274,34,Male,No,Sometimes,1 to 50,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Yes,Some Of Them,No,No,Don't Know,No,No
+275,38,Male,No,Rarely,1 to 50,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,May Be,No,No,Yes
+276,33,Male,No,Sometimes,51 to 200,No,Yes,Yes,No,Yes,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+277,34,Male,No,Sometimes,1 to 50,No,No,Yes,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+278,28,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,May Be,No,Some Of Them,No,No,Don't Know,No,No
+279,28,Male,No,Rarely,51 to 200,No,No,Yes,Yes,Yes,Don't Know,Don't Know,Very Easy,May Be,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+280,23,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,No,No,No
+281,22,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Yes,Yes,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,Yes,No,Yes,Yes
+282,27,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,Yes,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,No
+283,18,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+284,35,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,Yes,No,No,Some Of Them,No,May Be,Don't Know,No,Yes
+285,25,Male,No,Sometimes,51 to 200,No,No,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,Yes,No,No,No
+286,27,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Yes,SomeWhat Easy,May Be,May Be,Yes,Yes,Yes,Yes,Yes,No,Yes
+287,26,Female,Yes,Rarely,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+288,18,Male,No,Never,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+289,38,Female,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Don't Know,No,May Be,Some Of Them,No,No,No,Don't Know,Yes,Yes
+290,26,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,No,Don't Know,No,Yes
+291,30,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,No,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,No
+292,35,Male,No,Never,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+293,45,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Don't Know,Don't Know,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+294,32,Male,No,Never,More than 1000,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+295,56,Male,No,Never,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,No,May Be,Yes,Some Of Them,No,May Be,Don't Know,No,Yes
+296,24,Female,No,Sometimes,201 to 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,May Be,No,No,No
+297,30,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,No,Yes,Yes,No,Yes
+298,60,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+299,33,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+300,37,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+301,23,Female,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+302,31,Female,No,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Yes,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+303,26,Male,No,Rarely,51 to 200,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+304,28,Female,Yes,Often,51 to 200,Yes,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,Yes,No,Some Of Them,Yes,No,No,Yes,No,Yes
+305,37,Female,No,Rarely,More than 1000,No,Yes,Yes,Yes,Don't Know,Yes,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+306,26,Male,Yes,Often,Not Applicable,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,Yes
+307,30,Other,Yes,Rarely,1 to 50,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+308,26,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,Yes,No
+309,25,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+310,27,Male,No,Sometimes,51 to 200,No,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+311,25,Male,No,Often,Not Applicable,Yes,No,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,Yes,May Be,No,No,No,May Be,Don't Know,No,Yes
+312,35,Male,No,Rarely,51 to 200,No,Yes,Yes,No,Don't Know,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+313,36,Male,No,Never,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Yes,No,Yes
+314,26,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,No,No,No,No,No,No,No,Yes
+315,27,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+316,30,Male,No,Sometimes,Not Applicable,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+317,29,Male,No,Sometimes,51 to 200,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,No
+318,25,Male,No,Never,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+319,22,Female,Yes,Often,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,No,No,Some Of Them,No,No,Yes,Yes,Yes
+320,29,Male,No,Sometimes,1 to 50,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+321,41,Male,Yes,Rarely,51 to 200,Yes,Yes,Yes,Yes,Don't Know,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+322,29,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+323,32,Male,No,Never,201 to 1000,No,Yes,Yes,No,Don't Know,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+324,24,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Yes,Yes,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+325,25,Male,No,Rarely,Not Applicable,No,Yes,Yes,No,Don't Know,No,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,Yes
+326,25,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,No
+327,30,Female,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,No,Some Of Them,No,No,Don't Know,No,No
+328,25,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Yes,Don't Know,Don't Know,No,No,Yes,Yes,No,No,Yes,No,Yes
+329,30,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+330,33,Male,Yes,Rarely,Not Applicable,No,No,No,No,No,No,Don't Know,SomeWhat Easy,Yes,Yes,No,No,May Be,No,Yes,Yes,Yes
+331,24,Male,No,Sometimes,1 to 50,No,Yes,Yes,No,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+332,25,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,No,No,No,Yes
+333,31,Male,No,Sometimes,51 to 200,No,No,Don't Know,No,No,No,Yes,SomeWhat Easy,May Be,No,No,No,No,Yes,No,No,No
+334,45,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Difficult,No,No,No,No,No,No,Don't Know,No,Yes
+335,29,Male,No,Sometimes,Not Applicable,Yes,No,No,Yes,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,No,No,No
+336,46,Male,No,Never,1 to 50,No,Yes,Yes,No,Yes,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+337,30,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,Yes
+338,29,Female,No,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,No,Don't Know,Very Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+339,24,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Don't Know,Don't Know,Yes,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,No
+340,29,Male,No,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+341,35,Male,No,Sometimes,1 to 50,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,No,No,No,No
+342,33,Female,Yes,Sometimes,1 to 50,Yes,Yes,No,Yes,No,No,Don't Know,Very Difficult,Yes,May Be,Some Of Them,Some Of Them,No,May Be,No,No,No
+343,27,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,Yes,No,No,No,No,May Be,No,No,No
+344,36,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+345,33,Male,No,Rarely,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,No,No,No
+346,25,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+347,23,Male,Yes,Sometimes,51 to 200,No,No,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,May Be,Yes,Don't Know,No,Yes
+348,54,Male,Yes,Never,More than 1000,No,Yes,Don't Know,No,Yes,Yes,Don't Know,Don't Know,No,No,No,Yes,No,No,Don't Know,No,Yes
+349,22,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,No
+350,25,Other,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+351,29,Male,No,Often,Not Applicable,No,No,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,May Be,May Be,Don't Know,No,No
+352,27,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,No,No,No,No,No,Yes,Yes,No,Yes
+353,30,Male,No,Never,Not Applicable,No,Yes,No,No,No,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+354,26,Male,Yes,Often,More than 1000,No,Yes,Yes,No,Don't Know,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,Yes
+355,25,Female,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,Yes,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,No,No,No
+356,31,Male,No,Sometimes,201 to 1000,No,No,No,Yes,No,Don't Know,Yes,Don't Know,No,No,Some Of Them,No,No,No,No,No,Yes
+357,33,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+358,34,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Don't Know,Yes,Yes,Don't Know,May Be,May Be,No,No,No,No,Don't Know,No,Yes
+359,34,Male,No,Sometimes,51 to 200,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,Yes,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+360,29,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+361,33,Female,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+362,34,Male,Yes,Rarely,1 to 50,Yes,Yes,No,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,No,Yes
+363,26,Male,Yes,Rarely,51 to 200,Yes,No,No,No,No,Don't Know,No,Don't Know,May Be,No,Some Of Them,Yes,No,Yes,No,No,Yes
+364,32,Male,Yes,Rarely,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,Yes,Yes,No,Yes
+365,113,Male,No,Often,Not Applicable,Yes,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,No,No,Yes
+366,28,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,No,No,No,No,No,No,Yes
+367,35,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+368,36,Male,Yes,Often,51 to 200,No,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+369,21,Male,Yes,Rarely,51 to 200,No,Yes,Yes,No,No,Don't Know,Yes,Don't Know,No,No,Yes,Yes,May Be,May Be,Don't Know,No,Yes
+370,21,Male,No,Sometimes,Not Applicable,No,No,Don't Know,No,No,No,No,Very Easy,Yes,No,Some Of Them,No,No,May Be,No,No,Yes
+371,22,Female,No,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Yes,SomeWhat Easy,No,No,No,Some Of Them,No,No,Yes,No,No
+372,41,Male,Yes,Often,More than 1000,No,Yes,Yes,No,Yes,Yes,Don't Know,SomeWhat Easy,May Be,No,Yes,Some Of Them,No,May Be,No,Yes,Yes
+373,55,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+374,32,Female,No,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+375,21,Female,Yes,Rarely,1 to 50,No,Yes,Don't Know,No,Don't Know,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,Yes,Don't Know,No,Yes
+376,45,Male,No,Never,1 to 50,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,Yes
+377,27,Female,No,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Yes,Don't Know,Yes,May Be,No,No,No,No,No,No,Yes
+378,25,Female,Yes,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Yes,No,Yes
+379,34,Other,Yes,Rarely,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Very Difficult,May Be,May Be,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+380,26,Female,Yes,Never,More than 1000,No,Yes,Yes,Yes,No,Yes,Yes,Don't Know,May Be,No,No,No,No,No,Don't Know,No,Yes
+381,41,Male,No,Never,201 to 1000,No,Yes,Yes,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+382,27,Male,No,Rarely,More than 1000,No,Yes,Yes,No,Yes,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+383,31,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,No,No,Don't Know,No,Yes
+384,25,Male,Yes,Often,1 to 50,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,No,Yes,No,No,Yes
+385,26,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,Yes,Some Of Them,No,No,No,No,No,Yes
+386,27,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,May Be,No,Yes,No,No,Don't Know,No,Yes
+387,42,Male,No,Never,201 to 1000,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+388,29,Other,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,Yes,No,No,Don't Know,Very Difficult,Yes,No,Some Of Them,No,No,May Be,No,No,Yes
+389,25,Female,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+390,33,Female,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,No,Yes,Yes,Don't Know,May Be,No,Some Of Them,No,No,Yes,Don't Know,No,Yes
+391,91,Other,Yes,Often,Not Applicable,No,Yes,No,Yes,No,No,No,Very Difficult,Yes,Yes,No,No,Yes,No,No,Yes,Yes
+392,40,Female,Yes,Rarely,More than 1000,No,No,Yes,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,No,No,No,No,Don't Know,No,Yes
+393,31,Male,No,Never,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,No,Don't Know,No,No
+394,26,Male,Yes,Often,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+395,24,Female,Yes,Sometimes,201 to 1000,No,No,No,No,No,No,No,Very Difficult,Yes,May Be,No,No,No,May Be,No,Yes,No
+396,29,Male,No,Never,More than 1000,No,No,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+397,48,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,May Be,No,No,No,No,No,No,No
+398,35,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Difficult,May Be,May Be,Some Of Them,Yes,No,May Be,No,Yes,No
+399,32,Female,No,Never,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,No
+400,29,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,Don't Know,Don't Know,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,Yes,No,Yes
+401,26,Male,Yes,Often,Not Applicable,No,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,No,No,Yes
+402,28,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,No,No,Yes
+403,23,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,No,No,No
+404,35,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,No,No,Don't Know,Very Difficult,May Be,May Be,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+405,29,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,Yes
+406,26,Male,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,No,No,No
+407,33,Male,Yes,Never,1 to 50,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Yes,May Be,Yes,Some Of Them,No,No,Yes,No,Yes
+408,33,Male,No,Sometimes,More than 1000,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,No,No,May Be,Yes,No,No
+409,22,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,May Be,No,Don't Know,No,No
+410,30,Female,Yes,Sometimes,201 to 1000,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,No
+411,33,Male,Yes,Often,More than 1000,Yes,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,Yes,No,No,No,No,No,No,No,Yes
+412,31,Female,Yes,Rarely,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Very Difficult,Yes,May Be,No,No,No,May Be,No,No,Yes
+413,21,Male,Yes,Never,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,No
+414,31,Other,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,Yes,Yes,No,Yes
+415,26,Female,No,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+416,30,Male,Yes,Often,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,No
+417,30,Female,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,No,No,Yes
+418,23,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,No,No,No
+419,34,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Don't Know,No,No
+420,55,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,No,No,Yes,Yes
+421,28,Male,Yes,Rarely,Not Applicable,Yes,Yes,Yes,No,No,No,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+422,26,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,Don't Know,No,Don't Know,Don't Know,No,No,Some Of Them,No,No,Yes,Don't Know,No,No
+423,28,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,Yes,Yes,No,Don't Know,Very Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+424,32,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+425,28,Female,No,Rarely,More than 1000,No,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,Yes
+426,21,Male,No,Sometimes,Not Applicable,No,No,Don't Know,No,No,Yes,Yes,Don't Know,No,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,No
+427,24,Male,Yes,Sometimes,51 to 200,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+428,26,Female,No,Sometimes,More than 1000,No,No,Yes,No,Yes,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+429,23,Male,No,Sometimes,More than 1000,No,No,Yes,No,No,No,Don't Know,Don't Know,No,No,Yes,No,No,Yes,Don't Know,No,No
+430,24,Female,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,Yes,Yes,Yes,No,No
+431,28,Male,No,Never,51 to 200,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Yes,No,No
+432,24,Female,Yes,Rarely,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Easy,Yes,No,No,Some Of Them,No,Yes,Yes,No,Yes
+433,33,Male,No,Often,Not Applicable,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,Yes,May Be,Some Of Them,Some Of Them,Yes,Yes,Don't Know,No,Yes
+434,34,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,No,May Be,Don't Know,No,No
+435,27,Female,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+436,28,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+437,26,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,Yes,No
+438,20,Male,No,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+439,23,Female,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+440,29,Male,Yes,Rarely,Not Applicable,Yes,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+441,26,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,No,No,No,May Be,No,No,No
+442,36,Male,No,Rarely,More than 1000,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,SomeWhat Easy,May Be,No,No,No,No,No,Don't Know,No,No
+443,41,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,No,Some Of Them,Yes,May Be,Yes,Yes,Yes,Yes
+444,33,Female,No,Sometimes,51 to 200,Yes,Yes,Yes,No,Don't Know,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Yes,No,No
+445,23,Male,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+446,39,Male,Yes,Often,More than 1000,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,May Be,No,Yes,No
+447,34,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,No
+448,26,Female,No,Sometimes,51 to 200,No,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+449,24,Male,No,Rarely,1 to 50,No,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+450,37,Male,Yes,Rarely,More than 1000,No,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+451,43,Male,Yes,Often,Not Applicable,Yes,Yes,Yes,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+452,40,Other,Yes,Never,More than 1000,No,Yes,Yes,Yes,Yes,Don't Know,Yes,Don't Know,Yes,May Be,No,Some Of Them,No,May Be,Yes,No,No
+453,30,Male,Yes,Often,More than 1000,No,Yes,Yes,Yes,Yes,No,Don't Know,Very Difficult,Yes,No,Some Of Them,No,No,No,No,Yes,Yes
+454,34,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,Yes,Some Of Them,No,No,No,Don't Know,No,Yes
+455,27,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,No,No,No,No,Yes,Don't Know,No,Yes
+456,36,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,Yes,Don't Know,No,No
+457,27,Male,No,Rarely,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+458,35,Male,Yes,Never,51 to 200,No,Yes,Yes,No,No,No,Yes,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,No
+459,32,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,Yes,Yes,No,No
+460,37,Male,No,Sometimes,201 to 1000,No,Yes,Yes,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+461,29,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+462,33,Female,No,Never,201 to 1000,No,Yes,Yes,No,Yes,Yes,Don't Know,Very Easy,May Be,No,Some Of Them,Yes,No,No,Yes,No,No
+463,28,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,No
+464,26,Female,Yes,Never,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,No,No,May Be,No,No,No
+465,27,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Yes,Don't Know,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+466,38,Male,No,Sometimes,1 to 50,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,May Be,Yes,No,Yes
+467,57,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,No,No,Yes
+468,28,Male,No,Sometimes,More than 1000,No,Yes,No,No,No,No,No,Very Difficult,Yes,May Be,No,Some Of Them,No,May Be,No,No,Yes
+469,26,Male,No,Never,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,May Be,May Be,No,No,No
+470,42,Female,No,Rarely,51 to 200,Yes,Yes,Yes,Yes,No,No,Yes,Don't Know,Yes,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+471,31,Male,No,Sometimes,51 to 200,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+472,58,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,Yes,Yes,No,Yes
+473,29,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Very Difficult,Yes,No,No,No,No,May Be,No,No,No
+474,39,Female,No,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+475,34,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Difficult,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+476,57,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,May Be,May Be,No,No,No,May Be,Don't Know,No,Yes
+477,27,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,No,No,No,No,Yes,Yes
+478,23,Male,Yes,Often,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,May Be,Yes,Yes,May Be,Yes,Don't Know,No,Yes
+479,18,Male,No,Sometimes,201 to 1000,Yes,No,Don't Know,No,No,Don't Know,Don't Know,Very Easy,Yes,No,No,No,No,May Be,Don't Know,No,No
+480,30,Female,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+481,23,Male,No,Never,1 to 50,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,May Be,Yes,Yes,No,No
+482,43,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,Yes,May Be,No,No,No,Yes,Don't Know,No,Yes
+483,18,Female,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,Yes
+484,29,Male,No,Rarely,Not Applicable,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+485,48,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,No
+486,43,Male,No,Sometimes,1 to 50,No,No,No,Yes,Don't Know,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,Yes,No,Yes,Yes
+487,28,Female,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,May Be,Don't Know,No,Yes
+488,30,Male,Yes,Often,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+489,26,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Yes,Very Easy,May Be,No,Some Of Them,Yes,No,May Be,Yes,No,No
+490,33,Male,No,Never,Not Applicable,No,No,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,No,No,No
+491,31,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Yes,Don't Know,No,No,No,Some Of Them,No,No,Yes,No,No
+492,30,Male,No,Rarely,51 to 200,No,No,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+493,27,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,May Be,No,Yes,No
+494,24,Female,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,Yes,Yes
+495,25,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+496,23,Female,Yes,Often,More than 1000,No,Yes,Yes,No,Don't Know,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Yes,Yes,Yes
+497,36,Male,No,Sometimes,More than 1000,No,No,Yes,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,No,No,No,No,Yes,Yes
+498,25,Female,Yes,Often,Not Applicable,Yes,Yes,Don't Know,No,No,No,Yes,SomeWhat Easy,Yes,No,Some Of Them,No,No,May Be,No,Yes,Yes
+499,54,Male,No,Sometimes,More than 1000,Yes,No,No,Yes,Yes,Yes,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,No,No,Yes
+500,34,Male,No,Rarely,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+501,38,Female,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,May Be,No,No,No,No,No,No,Yes
+502,40,Male,Yes,Sometimes,More than 1000,No,Yes,No,No,No,No,No,Don't Know,Yes,May Be,Some Of Them,No,No,May Be,No,Yes,No
+503,32,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,Don't Know,Don't Know,Don't Know,No,No,No,Some Of Them,No,May Be,Don't Know,No,No
+504,25,Male,No,Never,More than 1000,No,No,Don't Know,No,Don't Know,Yes,Don't Know,Don't Know,No,No,Yes,Yes,No,Yes,Don't Know,No,No
+505,35,Female,No,Sometimes,51 to 200,No,Yes,No,Yes,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,No,No,Yes
+506,46,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Yes,No,Yes
+507,42,Male,No,Never,51 to 200,No,No,Yes,No,Yes,No,Don't Know,Very Difficult,May Be,No,Yes,Yes,May Be,Yes,No,No,No
+508,32,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+509,47,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,Yes,Yes,No,Yes
+510,22,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Don't Know,Yes,Don't Know,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+511,33,Female,No,Sometimes,201 to 1000,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+512,25,Female,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,No,SomeWhat Easy,May Be,No,Some Of Them,No,No,No,Yes,No,No
+513,29,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,No
+514,39,Male,No,Never,1 to 50,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,No,No
+515,38,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Yes,Don't Know,Yes,No,No,No,No,No,No,No,Yes
+516,43,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+517,46,Male,No,Rarely,201 to 1000,Yes,Yes,Yes,No,Yes,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+518,38,Female,Yes,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Very Easy,May Be,No,Yes,Yes,No,No,No,Yes,Yes
+519,33,Male,No,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,No,Yes,Very Easy,Yes,Yes,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+520,34,Male,Yes,Often,1 to 50,No,Yes,No,Yes,No,No,Yes,Very Easy,May Be,May Be,Yes,Yes,No,No,No,No,Yes
+521,62,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Don't Know,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+522,23,Female,No,Sometimes,More than 1000,No,No,Don't Know,No,Don't Know,Don't Know,Yes,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+523,35,Male,No,Sometimes,More than 1000,No,No,No,No,No,No,Don't Know,Don't Know,May Be,May Be,No,No,No,No,No,No,No
+524,25,Male,Yes,Rarely,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,Yes,No,No,No,No,Don't Know,Yes,No
+525,36,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,Yes,Don't Know,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,Yes,Yes,No,Yes
+526,41,Female,Yes,Rarely,201 to 1000,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+527,24,Male,No,Sometimes,Not Applicable,No,Yes,Yes,Yes,Don't Know,Don't Know,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,No
+528,51,Male,No,Sometimes,1 to 50,Yes,Yes,No,Yes,Yes,No,No,SomeWhat Easy,Yes,Yes,No,No,No,No,Don't Know,Yes,Yes
+529,29,Male,No,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,Yes,Yes,Very Easy,No,No,No,Some Of Them,No,No,Yes,No,Yes
+530,31,Female,Yes,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,No,No,Yes,No,Yes
+531,27,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,Yes,Don't Know,No,No
+532,31,Male,No,Rarely,51 to 200,No,Yes,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Yes,Yes,Yes,No,No,Yes
+533,27,Female,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,No,Very Difficult,Yes,May Be,No,No,No,May Be,No,No,No
+534,23,Male,No,Rarely,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+535,21,Male,No,Never,1 to 50,No,Yes,Don't Know,No,Don't Know,No,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,No
+536,27,Female,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,No,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,No,No,No,Yes
+537,39,Male,Yes,Often,1 to 50,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Yes,No,No,No,No,Yes
+538,26,Male,Yes,Never,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,No,No,No,Yes
+539,27,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+540,22,Female,Yes,Sometimes,201 to 1000,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+541,26,Female,Yes,Often,51 to 200,No,No,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,No,No,No,May Be,No,No,Yes
+542,31,Female,Yes,Rarely,51 to 200,No,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+543,32,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,Yes,Yes,Yes,No,No
+544,28,Female,Yes,Often,51 to 200,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,Yes,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+545,28,Other,Yes,Rarely,51 to 200,No,Yes,No,No,No,No,Yes,SomeWhat Easy,Yes,Yes,Some Of Them,Some Of Them,Yes,No,No,Yes,Yes
+546,23,Female,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Very Easy,May Be,No,No,Some Of Them,No,Yes,Yes,No,No
+547,30,Male,No,Never,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+548,36,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,No,Yes,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Yes,No,Yes,No,No,Yes
+549,21,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+550,30,Male,No,Often,1 to 50,No,Yes,No,No,Don't Know,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,May Be,Yes,Don't Know,No,No
+551,25,Other,Yes,Sometimes,201 to 1000,No,No,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+552,32,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,Yes
+553,29,Female,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+554,21,Other,No,Sometimes,1 to 50,No,Yes,No,Yes,Yes,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+555,27,Female,Yes,Rarely,51 to 200,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+556,32,Female,No,Often,More than 1000,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+557,34,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+558,33,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,No,No,May Be,Don't Know,No,No
+559,22,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,Yes
+560,24,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Yes,No,No
+561,65,Male,No,Sometimes,Not Applicable,Yes,No,No,No,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,No,No,No,Yes,No,No
+562,27,Male,Yes,Sometimes,51 to 200,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,No,No,No,Yes,No,Yes
+563,33,Male,No,Never,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,No
+564,36,Male,No,Rarely,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+565,40,Male,No,Never,1 to 50,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,No,No,No
+566,28,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,No,No,Yes
+567,39,Male,No,Sometimes,201 to 1000,No,Yes,Yes,No,Yes,Don't Know,Yes,Don't Know,Yes,May Be,Yes,Yes,No,May Be,Don't Know,No,Yes
+568,32,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,No,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Some Of Them,May Be,Yes,Don't Know,No,Yes
+569,31,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,May Be,No,No,Some Of Them,No,Yes,No,No,No
+570,38,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,No,Don't Know,No,Yes
+571,23,Male,Yes,Rarely,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Yes,No,Yes
+572,42,Male,No,Often,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Yes,Yes,May Be,May Be,Don't Know,No,Yes
+573,27,Female,No,Sometimes,201 to 1000,No,Yes,Don't Know,No,Don't Know,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Yes,No,No
+574,26,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,No,No,No,Yes,Yes
+575,50,Male,No,Never,1 to 50,Yes,Yes,No,Yes,No,No,Don't Know,Don't Know,No,No,No,No,No,May Be,No,No,No
+576,37,Male,Yes,Never,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,No
+577,23,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,No,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,Don't Know,No,No
+578,33,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+579,29,Male,No,Never,1 to 50,Yes,Yes,Yes,Yes,No,No,Yes,Very Difficult,Yes,No,Some Of Them,No,No,Yes,No,No,No
+580,34,Male,Yes,Sometimes,1 to 50,Yes,No,Yes,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+581,41,Male,Yes,Often,More than 1000,No,Yes,Yes,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,Yes,Yes
+582,50,Male,Yes,Sometimes,51 to 200,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+583,29,Male,No,Never,More than 1000,No,No,Yes,No,Yes,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,Don't Know,Yes,Yes
+584,35,Male,No,Never,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+585,27,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,Don't Know,Yes,No,Some Of Them,Yes,No,No,No,No,No
+586,40,Female,No,Never,1 to 50,No,No,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Yes,Yes,May Be,May Be,Don't Know,No,No
+587,27,Male,No,Often,51 to 200,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,No,Yes,Yes
+588,29,Female,No,Never,1 to 50,No,Yes,Yes,Yes,Yes,No,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,No
+589,31,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Yes,Yes,No,May Be,Don't Know,No,Yes
+590,43,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Don't Know,No,Yes
+591,34,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,Yes,Yes
+592,29,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,No,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+593,19,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,May Be,Don't Know,No,Yes
+594,41,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,No,No,Yes
+595,29,Male,Yes,Never,51 to 200,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+596,23,Male,No,Rarely,51 to 200,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Yes,No,No
+597,24,Female,Yes,Sometimes,51 to 200,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,No,No,No,No,No,Yes,Yes
+598,31,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,No
+599,43,Male,No,Sometimes,201 to 1000,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,No,Yes,No,No
+600,31,Male,Yes,Rarely,51 to 200,No,Yes,No,No,No,Don't Know,Don't Know,SomeWhat Easy,Yes,Yes,Some Of Them,No,No,No,No,Yes,Yes
+601,29,Male,Yes,Often,51 to 200,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+602,35,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,Yes,Yes,Don't Know,Very Easy,No,No,Yes,Yes,No,May Be,Yes,No,No
+603,33,Male,Yes,Sometimes,51 to 200,No,No,Yes,No,No,No,Yes,SomeWhat Easy,Yes,Yes,No,No,No,No,No,No,Yes
+604,30,Other,Yes,Often,Not Applicable,Yes,No,No,Yes,No,Yes,Yes,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+605,27,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Yes,Don't Know,May Be,May Be,No,No,No,May Be,No,No,No
+606,32,Male,No,Sometimes,51 to 200,No,Yes,No,Yes,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,No,No,No
+607,50,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+608,24,Male,No,Never,1 to 50,No,No,Don't Know,No,No,No,Don't Know,Don't Know,May Be,Yes,Some Of Them,No,No,May Be,No,No,No
+609,27,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,Yes,No,No
+610,27,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,No
+611,32,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+612,42,Male,No,Rarely,Not Applicable,Yes,No,No,Yes,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+613,37,Male,No,Often,More than 1000,No,No,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,No,No,No
+614,30,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,Yes,No,Yes,No
+615,29,Male,No,Rarely,More than 1000,No,Yes,Yes,No,No,No,Don't Know,Very Easy,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,No
+616,30,Male,No,Often,Not Applicable,Yes,Yes,No,No,No,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,No,Yes
+617,35,Male,No,Never,1 to 50,No,Yes,Yes,No,Yes,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,No
+618,35,Male,Yes,Rarely,51 to 200,Yes,No,Yes,Yes,No,No,Yes,Very Difficult,Yes,No,Some Of Them,No,No,May Be,No,No,Yes
+619,38,Male,Yes,Often,1 to 50,Yes,Yes,No,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+620,22,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,Yes
+621,24,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+622,22,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,May Be,Some Of Them,Yes,May Be,Yes,No,Yes,No
+623,31,Female,No,Often,1 to 50,Yes,Yes,Yes,Yes,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+624,23,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,Yes,May Be,No,No,No,No,Don't Know,No,Yes
+625,31,Female,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+626,28,Female,Yes,Rarely,201 to 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,May Be,No,No,Some Of Them,No,No,No,No,Yes
+627,37,Other,Yes,Sometimes,51 to 200,No,No,Yes,Yes,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+628,34,Male,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,No,No,Yes
+629,32,Male,No,Sometimes,1 to 50,Yes,Yes,No,Yes,No,No,Yes,Very Difficult,Yes,May Be,Some Of Them,No,No,May Be,No,Yes,No
+630,28,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,No,Don't Know,Yes,Yes
+631,24,Female,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,Yes
+632,56,Male,Yes,Rarely,Not Applicable,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Yes,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+633,31,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,No,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+634,34,Female,No,Sometimes,51 to 200,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Yes,No,Yes
+635,35,Male,No,Rarely,51 to 200,No,No,Don't Know,No,Yes,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+636,28,Male,No,Never,1 to 50,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,Yes,Yes,Don't Know,No,No
+637,36,Male,Yes,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,Yes,Yes
+638,30,Male,No,Often,1 to 50,No,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+639,35,Male,No,Sometimes,Not Applicable,Yes,Yes,Yes,No,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+640,49,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,Yes,No,Don't Know,SomeWhat Easy,Yes,Yes,No,No,No,No,No,Yes,Yes
+641,36,Male,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+642,35,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+643,29,Female,Yes,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,No,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+644,57,Male,No,Never,1 to 50,No,Yes,Yes,Yes,No,Yes,Yes,SomeWhat Easy,Yes,May Be,No,No,No,May Be,Don't Know,Yes,No
+645,31,Female,Yes,Rarely,51 to 200,No,No,Yes,No,No,No,No,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,Yes,Yes
+646,37,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,No
+647,25,Male,Yes,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+648,30,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+649,26,Female,Yes,Sometimes,51 to 200,No,No,No,Yes,Yes,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,No,Don't Know,No,No
+650,22,Female,No,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,No,Some Of Them,No,Yes,Don't Know,No,No
+651,39,Male,No,Rarely,More than 1000,Yes,No,Don't Know,No,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+652,29,Male,Yes,Never,51 to 200,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,No,No,No,No,No,No,Yes
+653,54,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,Yes,Yes,Don't Know,Yes,Yes
+654,34,Female,Yes,Never,201 to 1000,No,No,Don't Know,No,Yes,Yes,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,Yes,No
+655,32,Male,No,Never,201 to 1000,No,No,Yes,No,Yes,Yes,Don't Know,Very Easy,May Be,No,No,No,No,No,Yes,No,Yes
+656,25,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,No,Yes,Don't Know,No,No
+657,29,Male,No,Rarely,Not Applicable,No,Yes,No,No,No,No,No,SomeWhat Easy,No,May Be,Some Of Them,No,No,No,Yes,No,No
+658,32,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+659,30,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Don't Know,Yes,Don't Know,May Be,No,Some Of Them,Yes,No,Yes,Yes,No,Yes
+660,31,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+661,20,Female,No,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+662,27,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+663,32,Male,No,Never,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+664,26,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+665,30,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,No,No,Yes,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+666,30,Male,No,Sometimes,1 to 50,Yes,Yes,No,No,Don't Know,No,Don't Know,Very Difficult,May Be,May Be,Some Of Them,No,No,No,No,No,Yes
+667,22,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Yes,Yes,No
+668,24,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,No,No,No,No,Don't Know,No,No
+669,26,Male,No,Never,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,No,No,No,No,Don't Know,No,No
+670,43,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+671,26,Male,No,Never,1 to 50,No,Yes,No,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,No,No,May Be,Don't Know,No,No
+672,23,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,No
+673,26,Male,No,Sometimes,51 to 200,Yes,Yes,Yes,No,Don't Know,Yes,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Yes,No,No
+674,26,Female,Yes,Never,51 to 200,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Yes,No,No
+675,35,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,No,No,No
+676,28,Male,No,Sometimes,1 to 50,Yes,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,Yes
+677,22,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+678,29,Female,Yes,Rarely,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,No,Don't Know,No,Yes
+679,29,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,No
+680,45,Male,No,Often,Not Applicable,Yes,Yes,Yes,No,No,Yes,Don't Know,Very Easy,No,No,Yes,Yes,No,May Be,Yes,No,Yes
+681,33,Male,No,Rarely,1 to 50,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,Yes
+682,38,Male,No,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+683,19,Other,Yes,Often,1 to 50,No,No,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,No,No,No,May Be,No,No,Yes
+684,29,Female,No,Rarely,More than 1000,Yes,No,Yes,Yes,Yes,Don't Know,Yes,SomeWhat Easy,No,No,No,Yes,No,May Be,Don't Know,No,Yes
+685,21,Female,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,No
+686,23,Female,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,Yes
+687,33,Female,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+688,49,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,No,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,No,Yes,No,Yes
+689,28,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+690,27,Female,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Yes,Don't Know,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+691,23,Male,No,Sometimes,Not Applicable,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+692,29,Male,No,Never,Not Applicable,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,No,No
+693,30,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Yes,SomeWhat Easy,No,No,Some Of Them,No,May Be,May Be,Don't Know,No,No
+694,28,Female,No,Sometimes,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+695,32,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,Yes,No,No,No
+696,32,Male,No,Sometimes,1 to 50,No,No,Yes,Yes,No,No,Yes,Very Easy,No,No,No,Yes,No,No,Yes,No,Yes
+697,37,Male,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,No,No,No
+698,39,Female,No,Sometimes,More than 1000,Yes,No,No,Yes,No,No,Don't Know,Very Difficult,Yes,May Be,No,No,No,May Be,No,No,No
+699,31,Male,No,Sometimes,201 to 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,No,Yes,No,No
+700,29,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,No,No,No,Don't Know,No,No
+701,30,Male,No,Sometimes,51 to 200,No,No,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,No
+702,33,Male,Yes,Rarely,Not Applicable,Yes,Yes,No,Yes,Yes,Yes,No,Very Difficult,No,No,Yes,Yes,No,No,Yes,Yes,Yes
+703,37,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,Don't Know,Don't Know,Yes,Don't Know,May Be,No,Yes,Yes,No,No,Don't Know,No,Yes
+704,23,Male,No,Often,1 to 50,No,No,Yes,Yes,Yes,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+705,43,Male,Yes,Sometimes,1 to 50,No,No,Yes,No,No,Yes,Don't Know,SomeWhat Easy,Yes,No,No,No,No,No,No,No,Yes
+706,32,Male,No,Rarely,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,No,May Be,No,Yes,Yes
+707,26,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,Yes,Some Of Them,No,No,No,No,No,No
+708,32,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,Yes,Yes,Don't Know,No,Yes
+709,37,Female,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,No,No,No,Don't Know,No,No
+710,29,Male,No,Often,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+711,34,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,May Be,Don't Know,No,No
+712,27,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,No,Yes,No,No
+713,30,Male,Yes,Never,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+714,29,Male,No,Never,Not Applicable,No,Yes,Yes,Yes,No,Yes,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,No,No,No
+715,32,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Very Difficult,Yes,May Be,Some Of Them,No,No,No,No,No,Yes
+716,32,Male,No,Sometimes,1 to 50,No,No,No,No,No,No,Don't Know,SomeWhat Easy,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+717,25,Male,No,Sometimes,201 to 1000,No,Yes,Yes,Yes,Don't Know,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,Yes,Yes,Yes,No,No
+718,37,Male,No,Sometimes,Not Applicable,Yes,Yes,Yes,Yes,Yes,No,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+719,29,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+720,27,Male,No,Sometimes,1 to 50,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,No,Don't Know,No,No
+721,33,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+722,30,Male,Yes,Sometimes,More than 1000,No,No,Don't Know,No,No,No,No,Very Difficult,Yes,No,Some Of Them,No,No,Yes,No,Yes,Yes
+723,29,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Yes,Yes,No,May Be,Don't Know,No,No
+724,25,Male,Yes,Never,Not Applicable,Yes,Yes,Don't Know,No,Yes,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,Yes,No,No,No,No,Yes
+725,33,Male,Yes,Sometimes,Not Applicable,No,No,No,Yes,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,Yes
+726,31,Male,No,Never,51 to 200,Yes,Yes,No,No,No,No,No,Don't Know,No,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+727,21,Male,No,Rarely,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,No,No,No
+728,30,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,No,Very Difficult,Yes,Yes,No,No,No,No,No,No,Yes
+729,29,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,No,No,No,No
+730,43,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,Very Difficult,Yes,No,Yes,No,No,May Be,No,Yes,Yes
+731,37,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,Yes,Yes,May Be,Yes,No,No,Yes
+732,24,Male,No,Sometimes,1 to 50,No,Yes,No,No,Yes,No,Don't Know,Don't Know,May Be,No,Yes,Some Of Them,No,No,Don't Know,No,No
+733,29,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,No,No,Don't Know,No,No
+734,31,Male,No,Sometimes,1 to 50,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,No,No,Yes,Yes,No,No,Don't Know,No,No
+735,5,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,No
+736,33,Male,No,Never,51 to 200,No,No,No,No,No,No,Don't Know,Very Easy,No,No,Yes,Some Of Them,No,Yes,No,No,No
+737,43,Male,No,Sometimes,More than 1000,No,No,Yes,Yes,Don't Know,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+738,33,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+739,27,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,Yes,Yes,Don't Know,May Be,No,Yes,Some Of Them,No,Yes,Yes,No,No
+740,36,Male,Yes,Sometimes,More than 1000,Yes,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,Yes
+741,37,Male,Yes,Sometimes,1 to 50,No,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,Yes,Yes
+742,32,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Very Difficult,Yes,May Be,No,No,No,No,No,No,No
+743,39,Male,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,Very Easy,No,No,No,Some Of Them,No,Yes,Yes,No,Yes
+744,31,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,Yes
+745,36,Male,No,Sometimes,51 to 200,Yes,Yes,Yes,Yes,No,No,Don't Know,Very Difficult,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,Yes
+746,30,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+747,28,Male,No,Sometimes,Not Applicable,No,Yes,Yes,No,No,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+748,32,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,No,SomeWhat Easy,May Be,No,Some Of Them,No,May Be,May Be,No,No,No
+749,35,Male,Yes,Rarely,Not Applicable,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+750,19,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,Yes,Don't Know,No,Yes
+751,33,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+752,42,Male,No,Sometimes,More than 1000,Yes,Yes,Don't Know,No,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,No,No,May Be,Yes,No,No
+753,37,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+754,40,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+755,36,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+756,29,Female,Yes,Sometimes,1 to 50,Yes,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,Yes
+757,38,Female,Yes,Sometimes,1 to 50,No,No,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,Yes
+758,26,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Don't Know,Don't Know,SomeWhat Easy,Yes,May Be,No,No,No,May Be,No,No,Yes
+759,34,Male,No,Rarely,1 to 50,No,Yes,No,No,No,No,Yes,SomeWhat Easy,May Be,May Be,No,Some Of Them,May Be,May Be,Yes,No,No
+760,21,Male,No,Often,More than 1000,No,No,No,Yes,No,No,No,Don't Know,Yes,No,Some Of Them,Some Of Them,No,Yes,No,Yes,Yes
+761,31,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,No,No,No,No,Yes,No,No
+762,37,Female,Yes,Rarely,1 to 50,No,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,May Be,May Be,Yes,Some Of Them,No,May Be,Yes,No,Yes
+763,37,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+764,38,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,No,Very Difficult,Yes,Yes,No,No,No,No,No,No,Yes
+765,27,Female,No,Sometimes,51 to 200,No,Yes,Don't Know,No,Yes,Don't Know,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,May Be,No,No,Yes
+766,39,Male,No,Sometimes,Not Applicable,No,Yes,No,No,Yes,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+767,33,Female,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,Yes,Some Of Them,No,No,No,No,No,Yes
+768,27,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,No,Yes,Yes,Don't Know,No,No
+769,36,Female,No,Never,Not Applicable,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,No,No,Yes
+770,28,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,No
+771,39,Male,No,Sometimes,201 to 1000,No,No,Don't Know,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+772,33,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Very Easy,May Be,May Be,Yes,Yes,No,No,Yes,No,Yes
+773,32,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,No
+774,28,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,Yes,Yes,No,No,No
+775,37,Male,Yes,Rarely,Not Applicable,No,Yes,No,No,No,No,Yes,SomeWhat Easy,Yes,No,Some Of Them,Yes,No,May Be,No,Yes,Yes
+776,39,Male,No,Sometimes,51 to 200,No,No,Yes,Yes,Yes,Yes,Yes,Very Easy,Yes,No,Some Of Them,Yes,No,May Be,No,Yes,Yes
+777,43,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,No,No,No
+778,32,Other,No,Sometimes,More than 1000,No,No,Don't Know,No,Yes,Yes,Don't Know,Don't Know,No,No,Yes,Some Of Them,Yes,Yes,Yes,Yes,Yes
+779,27,Female,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,No
+780,31,Female,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,Don't Know,No,No
+781,43,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,Yes,Yes,Don't Know,No,Yes
+782,33,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Yes,Yes,Yes,Yes,Don't Know,No,Yes
+783,34,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+784,33,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,Don't Know,No,No
+785,25,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+786,25,Male,Yes,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+787,32,Male,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,No,Yes,No,May Be,No,No,No
+788,25,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,Don't Know,Don't Know,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+789,37,Male,No,Sometimes,51 to 200,Yes,No,Don't Know,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Yes,Yes,No,No,Don't Know,No,No
+790,39,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,Yes
+791,29,Male,No,Rarely,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Don't Know,Yes,No
+792,33,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+793,37,Female,No,Often,Not Applicable,Yes,Yes,Don't Know,No,No,No,Yes,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,Yes,No,Yes,Yes
+794,35,Female,No,Sometimes,51 to 200,No,No,Yes,No,No,No,Yes,Very Difficult,Yes,May Be,No,Some Of Them,No,Yes,No,Yes,Yes
+795,22,Female,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Difficult,Yes,May Be,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+796,38,Male,No,Never,1 to 50,No,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,May Be,No,Yes,No
+797,32,Female,Yes,Often,51 to 200,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+798,28,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,May Be,Yes,No,Yes,No
+799,27,Male,Yes,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,Yes,No,No,No
+800,35,Female,No,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,May Be,No,Some Of Them,No,No,May Be,Yes,No,Yes
+801,29,Male,No,Never,51 to 200,No,No,Yes,Yes,Yes,No,Yes,Very Easy,Yes,May Be,Yes,Yes,No,May Be,Don't Know,No,No
+802,23,Male,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+803,39,Male,No,Sometimes,1 to 50,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,No
+804,30,Female,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,No,No,No,Yes,No,No
+805,32,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+806,28,Female,No,Sometimes,1 to 50,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+807,40,Female,Yes,Sometimes,51 to 200,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,Yes,Yes
+808,36,Female,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,No,Some Of Them,No,May Be,Yes,No,No
+809,27,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+810,41,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+811,29,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,No
+812,29,Male,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+813,35,Male,No,Often,Not Applicable,No,No,No,No,No,No,Yes,Very Difficult,Yes,No,Some Of Them,Some Of Them,No,Yes,No,Yes,Yes
+814,28,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+815,36,Female,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+816,39,Female,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,No,No,No,No,Yes,Don't Know,No,No
+817,39,Male,Yes,Sometimes,201 to 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Difficult,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+818,44,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,No,Very Easy,Yes,Yes,Some Of Them,No,No,No,Yes,No,Yes
+819,26,Other,No,Sometimes,Not Applicable,Yes,Yes,No,No,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,Yes
+820,35,Male,Yes,Often,Not Applicable,No,Yes,No,Yes,Yes,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,Yes,Yes,No,Yes
+821,40,Female,Yes,Sometimes,51 to 200,No,No,Yes,No,Yes,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,Yes
+822,35,Male,Yes,Often,Not Applicable,No,Yes,No,Yes,Yes,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,Yes,Yes,No,Yes
+823,38,Male,No,Never,More than 1000,Yes,Yes,No,Yes,No,No,No,Very Difficult,Yes,Yes,No,No,No,No,Don't Know,No,No
+824,34,Male,No,Sometimes,More than 1000,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+825,43,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+826,48,Female,Yes,Often,1 to 50,No,Yes,Don't Know,No,No,No,No,Very Difficult,Yes,Yes,No,Some Of Them,No,No,No,Yes,No
+827,20,Male,No,Never,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+828,40,Male,No,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,No
+829,29,Female,No,Rarely,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+830,35,Male,Yes,Sometimes,Not Applicable,No,No,No,Yes,No,No,Yes,Don't Know,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+831,29,Male,Yes,Sometimes,More than 1000,Yes,No,Yes,Yes,No,Yes,Yes,Very Easy,May Be,No,Some Of Them,No,No,No,Yes,No,No
+832,40,Male,No,Never,51 to 200,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+833,29,Male,No,Rarely,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+834,29,Female,Yes,Rarely,51 to 200,No,Yes,Yes,No,Don't Know,No,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,Don't Know,No,Yes
+835,34,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,Yes,Don't Know,No,Yes
+836,44,Male,Yes,Sometimes,201 to 1000,No,No,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,May Be,No,Yes,Yes
+837,24,Female,Yes,Often,Not Applicable,No,Yes,Yes,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,No,Yes,No,Yes,Yes
+838,47,Female,No,Sometimes,51 to 200,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Difficult,Yes,Yes,No,No,No,No,No,No,No
+839,43,Male,Yes,Sometimes,More than 1000,No,No,Don't Know,No,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+840,36,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,No,No,No
+841,43,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Very Difficult,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+842,36,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Don't Know,Yes,No
+843,31,Female,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Don't Know,No,Yes
+844,35,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Yes,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,No
+845,33,Male,Yes,Sometimes,1 to 50,No,No,Yes,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+846,37,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,Yes,Yes,Some Of Them,No,No,No,No,No,No
+847,34,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,Yes,Don't Know,Yes,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,Yes
+848,36,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Yes,No,No,No,Yes,No,Yes
+849,40,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+850,40,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,No,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+851,42,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,No,No,No,May Be,Don't Know,No,Yes
+852,23,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,Yes,No,Don't Know,Yes,Don't Know,May Be,No,No,Some Of Them,No,No,Don't Know,No,No
+853,21,Male,Yes,Never,Not Applicable,No,No,No,No,No,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+854,26,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+855,31,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+856,25,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,No
+857,51,Male,No,Never,More than 1000,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Yes,Yes,No,No,Yes,No,No
+858,24,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,Don't Know,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+859,33,Male,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,No,No,No
+860,32,Male,Yes,Rarely,Not Applicable,No,No,No,No,No,No,No,Don't Know,Yes,May Be,Some Of Them,No,No,No,No,No,Yes
+861,32,Male,Yes,Rarely,Not Applicable,No,No,No,No,No,No,No,Don't Know,Yes,May Be,Some Of Them,No,No,No,No,No,Yes
+862,26,Male,No,Rarely,Not Applicable,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+863,23,Male,No,Never,51 to 200,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+864,33,Male,Yes,Often,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Very Difficult,Yes,No,Some Of Them,Yes,No,May Be,No,No,Yes
+865,46,Male,No,Rarely,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,Yes,May Be,No,No,No,May Be,Yes,No,Yes
+866,34,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,No,SomeWhat Easy,Yes,May Be,No,No,No,Yes,No,Yes,No
+867,35,Male,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+868,39,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Very Difficult,May Be,May Be,Some Of Them,Yes,May Be,May Be,No,No,No
+869,32,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,No,No,No
+870,43,Male,No,Sometimes,More than 1000,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+871,56,Male,No,Rarely,More than 1000,Yes,Yes,Yes,Yes,Don't Know,Yes,Yes,SomeWhat Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+872,32,Female,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,Yes,Yes
+873,41,Male,No,Sometimes,1 to 50,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,Yes,No,Yes,No
+874,39,Male,No,Sometimes,More than 1000,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+875,37,Male,Yes,Sometimes,201 to 1000,No,No,Yes,Yes,No,No,Yes,Very Easy,May Be,No,No,No,No,No,No,No,No
+876,30,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Difficult,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+877,31,Male,No,Sometimes,1 to 50,No,Yes,Yes,No,Yes,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+878,29,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,No
+879,23,Female,Yes,Never,More than 1000,No,No,No,No,No,Yes,Don't Know,SomeWhat Easy,Yes,May Be,No,No,No,May Be,Don't Know,No,No
+880,31,Male,No,Never,1 to 50,No,Yes,Yes,Yes,No,Don't Know,Yes,Very Easy,May Be,No,No,No,No,No,Don't Know,No,Yes
+881,29,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+882,30,Male,No,Never,1 to 50,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+883,37,Male,No,Never,201 to 1000,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Yes,Yes,No
+884,36,Male,No,Never,Not Applicable,No,Yes,Yes,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,Yes,Yes,Yes,No,No
+885,35,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,May Be,No,No,Yes
+886,41,Male,Yes,Never,201 to 1000,Yes,No,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,No
+887,31,Male,No,Rarely,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+888,38,Male,Yes,Sometimes,201 to 1000,No,No,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,No,No,No
+889,26,Male,No,Sometimes,51 to 200,No,Yes,No,No,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+890,39,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,May Be,May Be,Don't Know,Yes,No
+891,42,Male,Yes,Sometimes,Not Applicable,Yes,No,Yes,No,Don't Know,Yes,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,May Be,Don't Know,No,No
+892,32,Male,Yes,Rarely,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Very Difficult,Yes,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+893,29,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+894,30,Male,Yes,Never,51 to 200,No,Yes,Yes,No,Don't Know,Yes,Don't Know,Very Difficult,Yes,Yes,Some Of Them,No,May Be,May Be,No,No,No
+895,40,Male,Yes,Often,201 to 1000,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+896,51,Male,No,Sometimes,51 to 200,No,No,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+897,33,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,No
+898,34,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+899,50,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+900,24,Male,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,No,No,No
+901,25,Male,Yes,Rarely,1 to 50,No,No,No,No,No,No,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,No,No,Yes
+902,43,Male,Yes,Rarely,1 to 50,No,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,Yes,Some Of Them,No,No,No,No,Yes,Yes
+903,25,Female,No,Often,Not Applicable,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Yes,Yes,Yes
+904,24,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Very Easy,No,No,No,No,No,May Be,Yes,No,No
+905,51,Male,No,Never,Not Applicable,No,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+906,49,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Yes,Yes,SomeWhat Easy,Yes,May Be,No,No,No,May Be,No,Yes,Yes
+907,30,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,No
+908,25,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,Yes,Yes,No,No,No,No,No,No,Yes
+909,36,Male,No,Rarely,201 to 1000,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,Yes
+910,48,Male,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,May Be,Yes,Yes,No,May Be,Yes,Yes,Yes
+911,48,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,No,No,May Be,No,Yes,Yes
+912,53,Male,No,Rarely,Not Applicable,Yes,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,No,Don't Know,No,Yes
+913,24,Female,Yes,Often,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,No,No,Don't Know,No,Yes
+914,33,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,Yes,No,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,No,Don't Know,No,Yes
+915,25,Female,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+916,30,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,No,No,May Be,No,No,Yes
+917,30,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+918,34,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+919,31,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,No
+920,22,Female,Yes,Often,More than 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,Yes,No,No,No,No,Don't Know,No,Yes
+921,28,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,Yes,Don't Know,No,No
+922,35,Male,Yes,Rarely,1 to 50,No,No,Yes,Yes,No,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,No,No,No,Yes
+923,28,Male,Yes,Sometimes,1 to 50,No,No,Yes,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+924,42,Male,No,Sometimes,More than 1000,No,No,No,Yes,Don't Know,No,Yes,SomeWhat Easy,Yes,May Be,Some Of Them,Some Of Them,No,Yes,No,Yes,Yes
+925,33,Male,Yes,Sometimes,201 to 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,No
+926,29,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Yes,No,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,No
+927,43,Male,Yes,Sometimes,201 to 1000,No,No,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,No,No,No
+928,29,Male,No,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Yes,No,No
+929,25,Male,No,Sometimes,51 to 200,Yes,Yes,Yes,No,No,No,Yes,Don't Know,No,No,Yes,Yes,May Be,May Be,Don't Know,No,No
+930,31,Male,Yes,Never,51 to 200,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+931,35,Female,Yes,Sometimes,Not Applicable,No,No,Yes,No,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,May Be,Yes,No,Yes
+932,34,Male,No,Often,Not Applicable,No,Yes,Don't Know,No,No,Yes,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+933,43,Other,No,Sometimes,51 to 200,Yes,Yes,Yes,Yes,No,Yes,Yes,Very Difficult,Yes,May Be,Some Of Them,No,No,May Be,No,Yes,Yes
+934,38,Male,Yes,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,Yes,No,Some Of Them,No,May Be,No,No,Yes
+935,26,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,No,Yes,Yes,Very Difficult,May Be,No,Some Of Them,Some Of Them,Yes,Yes,No,Yes,Yes
+936,38,Male,Yes,Rarely,Not Applicable,Yes,No,No,No,No,No,Yes,Very Difficult,May Be,No,No,No,No,No,No,No,Yes
+937,42,Male,No,Often,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,Yes
+938,33,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,May Be,May Be,Yes,Yes,Yes
+939,32,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+940,44,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,May Be,No,No,Yes
+941,28,Male,Yes,Rarely,More than 1000,No,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,No,No,Yes
+942,40,Male,Yes,Sometimes,More than 1000,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Difficult,Yes,No,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,Yes
+943,31,Female,Yes,Sometimes,201 to 1000,No,Yes,Yes,Yes,No,Don't Know,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,No,Yes,No,Yes
+944,32,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Yes,No,Some Of Them,No,No,No,Don't Know,No,No
+945,28,Male,Yes,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,No,No,Yes
+946,39,Male,Yes,Often,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Don't Know,Yes,No,Some Of Them,No,No,No,No,No,Yes
+947,45,Male,No,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,No,Yes,No,No
+948,43,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Yes,May Be,Yes,Yes,No,Yes
+949,35,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Don't Know,Yes,Don't Know,Very Difficult,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+950,40,Male,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,Don't Know,Don't Know,Yes,Very Easy,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+951,34,Male,No,Rarely,1 to 50,No,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+952,24,Male,Yes,Often,1 to 50,No,No,Don't Know,Yes,No,No,No,SomeWhat Easy,Yes,May Be,Some Of Them,Yes,No,May Be,No,Yes,Yes
+953,61,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,May Be,Some Of Them,Yes,No,May Be,No,Yes,Yes
+954,36,Female,Yes,Rarely,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,Yes
+955,38,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Yes,Don't Know,May Be,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+956,33,Male,Yes,Often,1 to 50,No,Yes,Don't Know,No,Yes,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,Yes,Yes,Yes,No,Yes
+957,30,Male,Yes,Never,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,No,No,No,No
+958,34,Male,Yes,Rarely,Not Applicable,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Yes,Some Of Them,No,May Be,Yes,No,Yes
+959,26,Male,No,Rarely,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+960,33,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+961,32,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,No,Yes,No,May Be,No,No,No
+962,25,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,Yes,Yes,Yes,No,No
+963,35,Male,No,Sometimes,1 to 50,Yes,No,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Yes,No,No,May Be,Don't Know,No,Yes
+964,24,Male,Yes,Often,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+965,55,Male,No,Often,More than 1000,No,No,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,Yes,May Be,No,Some Of Them,No,May Be,No,Yes,Yes
+966,33,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,No,Very Difficult,Yes,May Be,Some Of Them,Some Of Them,No,May Be,No,Yes,Yes
+967,26,Female,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Easy,May Be,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+968,25,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,No,No,Don't Know,No,No
+969,45,Male,Yes,Rarely,51 to 200,No,No,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,No
+970,33,Female,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+971,43,Male,No,Sometimes,More than 1000,Yes,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,May Be,No,No,No,May Be,No,Yes,No
+972,30,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,No,Very Difficult,Yes,Yes,No,No,No,No,Yes,Yes,Yes
+973,40,Male,Yes,Rarely,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,Don't Know,No,Yes
+974,49,Male,Yes,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,No,No,Yes,Yes,No,No,Yes,No,No
+975,29,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,No
+976,26,Male,No,Sometimes,201 to 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+977,38,Other,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,No,Yes,No
+978,27,Male,Yes,Sometimes,201 to 1000,No,No,Yes,Yes,Don't Know,No,Yes,SomeWhat Easy,May Be,May Be,No,Some Of Them,No,May Be,Don't Know,Yes,No
+979,26,Male,No,Never,Not Applicable,No,Yes,Yes,No,No,No,No,SomeWhat Easy,May Be,No,No,No,No,No,Don't Know,No,No
+980,28,Male,Yes,Often,1 to 50,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Yes,Yes,No,No,No,No,Yes
+981,40,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,No,May Be,No,No,Yes
+982,37,Female,Yes,Rarely,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,Yes,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,Yes,Yes
+983,34,Female,Yes,Often,1 to 50,Yes,No,Yes,Yes,No,Yes,No,SomeWhat Easy,Yes,Yes,Some Of Them,No,No,No,Don't Know,No,Yes
+984,28,Male,Yes,Often,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+985,27,Male,No,Never,1 to 50,No,Yes,Yes,No,Yes,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+986,29,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,No,Yes,Yes,No,Yes
+987,39,Female,Yes,Rarely,201 to 1000,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,Yes,No,No,No,No,No,Yes,No
+988,28,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,No,SomeWhat Easy,Yes,No,No,No,No,Yes,Yes,No,No
+989,23,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,No,Yes,Yes,Yes,SomeWhat Easy,No,No,No,No,No,May Be,Don't Know,No,No
+990,8,Other,Yes,Often,Not Applicable,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+991,38,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+992,19,Male,No,Sometimes,Not Applicable,No,Yes,Yes,No,No,Yes,Don't Know,Very Easy,No,No,Yes,Yes,No,No,Yes,No,No
+993,30,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Don't Know,Yes,Very Easy,No,No,Some Of Them,No,No,No,Yes,No,Yes
+994,28,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Very Easy,May Be,May Be,No,No,No,No,Yes,No,No
+995,20,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Yes,No,Yes
+996,35,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+997,39,Male,No,Rarely,51 to 200,Yes,Yes,Yes,Yes,No,No,Yes,Very Easy,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+998,31,Female,Yes,Never,More than 1000,No,No,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,Yes,No,No,No,No,Don't Know,No,No
+999,32,Male,No,Rarely,201 to 1000,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,No,Don't Know,No,No
+1000,27,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,No,No,No,No,No,No,Don't Know,No,No
+1001,25,Male,Yes,Often,Not Applicable,Yes,Yes,Yes,Yes,No,Don't Know,Yes,SomeWhat Easy,No,No,Yes,Yes,May Be,May Be,Don't Know,No,Yes
+1002,42,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,Yes
+1003,34,Male,Yes,Often,51 to 200,No,Yes,Yes,Yes,No,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Don't Know,No,Yes
+1004,26,Female,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,May Be,May Be,Don't Know,Yes,Yes
+1005,35,Male,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Easy,Yes,Yes,Some Of Them,Some Of Them,No,May Be,Yes,Yes,Yes
+1006,34,Male,No,Never,201 to 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Easy,May Be,No,Yes,Yes,No,No,Yes,No,No
+1007,38,Male,Yes,Sometimes,51 to 200,Yes,No,Yes,Yes,No,Yes,Yes,Very Easy,No,No,Yes,Yes,Yes,Yes,Don't Know,No,Yes
+1008,34,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,No,Some Of Them,No,No,May Be,Don't Know,No,No
+1009,39,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,Yes,Yes,No,Yes
+1010,44,Female,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,No,No,No,No,No,Don't Know,No,No
+1011,40,Male,No,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,No,No,Yes,No,No,Don't Know,No,No
+1012,33,Female,No,Never,Not Applicable,Yes,Yes,No,Yes,Don't Know,Don't Know,Yes,SomeWhat Easy,May Be,No,No,Some Of Them,No,No,Yes,No,No
+1013,24,Female,Yes,Sometimes,More than 1000,No,No,Yes,Yes,No,Don't Know,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,Some Of Them,No,No,No,Yes,No
+1014,38,Female,Yes,Sometimes,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+1015,31,Male,No,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Yes,Don't Know,Yes,May Be,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+1016,23,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Yes,Very Easy,May Be,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,No
+1017,26,Female,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,No,No
+1018,46,Female,No,Often,More than 1000,No,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+1019,30,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1020,25,Male,No,Rarely,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,Yes,Don't Know,Yes,No
+1021,19,Male,No,Never,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+1022,30,Female,Yes,Sometimes,201 to 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,No,Yes,Yes
+1023,32,Male,No,Never,Not Applicable,No,Yes,Yes,Yes,Yes,Yes,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,No,No
+1024,32,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,No,No,No,May Be,Don't Know,No,No
+1025,37,Male,Yes,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+1026,42,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+1027,25,Female,No,Never,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,May Be,No,Yes,No,No
+1028,19,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+1029,40,Female,Yes,Never,51 to 200,Yes,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,Yes,Yes,No,No,No,No,Don't Know,No,No
+1030,34,Male,No,Sometimes,More than 1000,No,No,Yes,No,Yes,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,No,No,Don't Know,No,No
+1031,26,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Yes,No,No
+1032,31,Male,Yes,Rarely,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Yes,Don't Know,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+1033,40,Male,Yes,Sometimes,More than 1000,Yes,No,Yes,No,Yes,Don't Know,Don't Know,Don't Know,Yes,May Be,Some Of Them,Some Of Them,No,May Be,No,No,No
+1034,31,Female,Yes,Often,1 to 50,No,Yes,No,No,No,No,No,Very Difficult,Yes,No,No,No,No,Yes,No,Yes,Yes
+1035,36,Male,No,Never,51 to 200,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,Yes,No
+1036,35,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,No,Don't Know,No,No
+1037,26,Male,Yes,Sometimes,1 to 50,Yes,Yes,No,No,No,No,Yes,Don't Know,No,No,Yes,Yes,No,May Be,Yes,No,Yes
+1038,44,Male,No,Sometimes,More than 1000,Yes,No,Don't Know,No,Don't Know,Don't Know,Yes,Don't Know,Yes,No,Some Of Them,No,No,No,No,No,No
+1039,34,Female,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+1040,35,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,No,No,No,No,No,No,Don't Know,No,No
+1041,28,Female,Yes,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+1042,33,Male,No,Sometimes,Not Applicable,Yes,Yes,Yes,No,Don't Know,Yes,Yes,Don't Know,No,No,Some Of Them,Yes,No,No,Yes,No,No
+1043,40,Male,Yes,Sometimes,More than 1000,Yes,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+1044,26,Male,No,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1045,29,Female,No,Often,More than 1000,No,No,Yes,Yes,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,Yes,No,Yes,Yes
+1046,26,Female,Yes,Sometimes,51 to 200,No,Yes,Yes,No,No,No,Yes,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1047,33,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+1048,28,Male,Yes,Sometimes,51 to 200,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,Yes,No
+1049,41,Male,No,Often,Not Applicable,Yes,No,No,Yes,Yes,Yes,Yes,Very Difficult,No,No,Some Of Them,Some Of Them,No,No,Yes,Yes,Yes
+1050,39,Male,Yes,Sometimes,Not Applicable,Yes,Yes,No,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,Yes,Yes
+1051,26,Female,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,May Be,No,Yes,Yes
+1052,23,Female,Yes,Sometimes,1 to 50,No,No,No,No,No,No,Don't Know,SomeWhat Easy,Yes,No,No,Some Of Them,No,May Be,No,No,No
+1053,35,Male,Yes,Often,More than 1000,No,Yes,Don't Know,No,No,No,Yes,Very Easy,No,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+1054,36,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+1055,42,Male,No,Rarely,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,No,No,No
+1056,39,Male,Yes,Sometimes,201 to 1000,No,Yes,Yes,Yes,No,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+1057,27,Male,No,Never,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,No
+1058,33,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,No,No,No,Very Easy,May Be,No,Some Of Them,Yes,No,May Be,Yes,No,No
+1059,31,Male,Yes,Often,More than 1000,No,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1060,28,Female,No,Rarely,Not Applicable,No,Yes,Yes,Yes,Don't Know,Yes,Yes,Very Easy,No,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,Yes
+1061,29,Female,No,Often,More than 1000,Yes,No,Yes,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,No,Yes
+1062,27,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Yes,Very Difficult,May Be,No,Some Of Them,No,No,May Be,No,No,Yes
+1063,44,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,No,No,Yes,SomeWhat Easy,No,No,No,No,No,No,Don't Know,No,No
+1064,25,Male,No,Often,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1065,24,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Yes,Yes,No,No,Don't Know,No,Yes
+1066,25,Male,Yes,Often,Not Applicable,No,No,Don't Know,No,No,No,Yes,Don't Know,No,No,Some Of Them,Yes,No,May Be,No,Yes,Yes
+1067,34,Male,No,Never,Not Applicable,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,No,Some Of Them,No,May Be,Don't Know,No,No
+1068,26,Male,No,Never,More than 1000,No,No,Yes,Yes,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,No,Yes,No,No,Don't Know,No,No
+1069,48,Male,No,Never,1 to 50,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,No,Some Of Them,Yes,No,May Be,Don't Know,No,No
+1070,34,Male,No,Sometimes,1 to 50,Yes,Yes,No,No,No,No,Don't Know,Very Difficult,Yes,May Be,Some Of Them,No,No,May Be,No,No,No
+1071,39,Female,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+1072,43,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,No,No,Yes,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,No
+1073,41,Male,No,Rarely,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Don't Know,Don't Know,May Be,May Be,Some Of Them,No,No,No,Yes,Yes,No
+1074,25,Male,No,Never,More than 1000,No,No,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+1075,31,Male,No,Sometimes,51 to 200,No,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,No,No,Yes
+1076,40,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Don't Know,Yes,Yes,No,No,No,May Be,No,Yes,Yes
+1077,43,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+1078,27,Female,Yes,Often,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,Very Difficult,May Be,No,Yes,Some Of Them,No,May Be,No,Yes,Yes
+1079,37,Female,Yes,Sometimes,1 to 50,Yes,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,Yes
+1080,32,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Yes,Very Difficult,May Be,No,Some Of Them,Yes,No,May Be,No,No,Yes
+1081,25,Male,Yes,Often,Not Applicable,No,Yes,No,Yes,No,No,Yes,Very Easy,May Be,No,Yes,Yes,No,May Be,No,No,Yes
+1082,29,Male,Yes,Often,Not Applicable,No,Yes,Don't Know,No,Don't Know,Yes,Don't Know,Very Difficult,No,May Be,Yes,Yes,May Be,No,Yes,No,Yes
+1083,30,Female,Yes,Often,More than 1000,No,No,Yes,No,No,No,Don't Know,SomeWhat Easy,Yes,No,No,No,No,May Be,No,No,Yes
+1084,34,Female,Yes,Often,1 to 50,No,No,Don't Know,No,Yes,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+1085,32,Male,Yes,Sometimes,Not Applicable,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+1086,37,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+1087,41,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Yes,No,No,Yes,No,Yes
+1088,38,Male,Yes,Never,More than 1000,No,No,Yes,No,Yes,Yes,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,No,No,No,No
+1089,32,Male,No,Sometimes,1 to 50,No,Yes,Yes,Yes,Yes,Don't Know,Yes,Don't Know,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,Yes
+1090,28,Female,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+1091,11,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,No,Yes,Very Easy,No,No,Some Of Them,Some Of Them,No,May Be,Yes,No,No
+1092,43,Male,Yes,Never,51 to 200,No,No,Yes,Yes,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,No
+1093,32,Male,Yes,Often,51 to 200,No,Yes,No,Yes,No,No,Don't Know,Very Difficult,Yes,No,Yes,Yes,No,Yes,No,No,Yes
+1094,25,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Don't Know,Yes,Don't Know,Yes,No,No,No,No,No,Yes,No,Yes
+1095,37,Male,No,Sometimes,51 to 200,No,Yes,Yes,No,No,Yes,Yes,Very Easy,No,No,No,Yes,No,No,Yes,No,Yes
+1096,36,Male,No,Sometimes,Not Applicable,No,No,No,Yes,No,No,No,Very Difficult,No,No,No,No,No,No,No,Yes,Yes
+1097,24,Male,Yes,Rarely,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,May Be,Yes,Yes,No,Yes
+1098,40,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,Yes
+1099,29,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,Yes,Don't Know,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,No
+1100,43,Male,No,Never,201 to 1000,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Some Of Them,No,No,Yes,No,No
+1101,29,Male,No,Sometimes,Not Applicable,Yes,Yes,Yes,No,No,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,No
+1102,26,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,No
+1103,33,Female,Yes,Often,Not Applicable,Yes,Yes,No,Yes,No,No,No,Very Difficult,Yes,Yes,No,No,No,May Be,No,Yes,Yes
+1104,35,Female,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Yes,Some Of Them,No,No,Yes,No,No
+1105,45,Male,No,Never,Not Applicable,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,May Be,Don't Know,No,No
+1106,25,Male,No,Rarely,Not Applicable,Yes,Yes,No,Yes,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,Yes
+1107,50,Male,No,Sometimes,1 to 50,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Yes,No,No,Don't Know,No,Yes
+1108,26,Male,Yes,Rarely,1 to 50,No,Yes,No,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,May Be,Yes,Yes,No,Yes
+1109,33,Female,No,Often,More than 1000,No,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,Don't Know,Yes,No,No,No,No,May Be,Don't Know,No,Yes
+1110,30,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,No,Very Easy,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+1111,33,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Yes,Yes,No,Don't Know,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+1112,29,Male,No,Often,Not Applicable,No,Yes,Yes,No,No,No,Yes,SomeWhat Easy,May Be,May Be,Yes,Some Of Them,No,Yes,No,No,Yes
+1113,37,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,May Be,Yes,Don't Know,No,No
+1114,25,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Yes,Yes,May Be,Yes,Don't Know,No,Yes
+1115,40,Male,No,Sometimes,More than 1000,No,No,Yes,No,Don't Know,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,No
+1116,24,Male,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,No,No,No,No,May Be,Don't Know,Yes,No
+1117,40,Male,No,Never,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Easy,May Be,No,Yes,Some Of Them,No,May Be,Don't Know,No,Yes
+1118,46,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,Yes,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,Some Of Them,No,May Be,Don't Know,No,Yes
+1119,38,Male,Yes,Rarely,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,Yes,No,No,Yes,No,Yes,Don't Know,No,Yes
+1120,34,Male,No,Never,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,Don't Know,Yes,Yes,No,No,No,No,Don't Know,No,No
+1121,32,Male,No,Rarely,Not Applicable,No,Yes,No,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,No,Yes,No,Yes,Yes
+1122,44,Male,No,Sometimes,More than 1000,No,No,No,No,No,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,No,No,Yes
+1123,33,Female,No,Never,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Very Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+1124,45,Female,No,Rarely,1 to 50,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+1125,35,Male,No,Sometimes,Not Applicable,No,Yes,Don't Know,No,Don't Know,Don't Know,Yes,Don't Know,No,No,No,No,No,No,Yes,No,No
+1126,26,Male,Yes,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,May Be,Yes,No,Yes,Yes
+1127,20,Female,No,Sometimes,1 to 50,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,Yes
+1128,64,Other,Yes,Often,Not Applicable,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Very Easy,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+1129,37,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Yes,SomeWhat Easy,May Be,No,Some Of Them,Yes,No,May Be,Yes,No,No
+1130,28,Male,No,Sometimes,More than 1000,No,No,Yes,No,No,No,Yes,SomeWhat Easy,May Be,No,No,No,No,Yes,No,No,No
+1131,42,Female,Yes,Sometimes,1 to 50,No,No,Yes,Yes,No,No,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,Yes,No,No,Yes
+1132,32,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,Yes,No
+1133,36,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,No,No,No,Don't Know,No,Yes
+1134,27,Male,No,Rarely,1 to 50,No,Yes,No,Yes,No,Yes,No,SomeWhat Easy,Yes,No,No,No,No,May Be,No,Yes,No
+1135,27,Male,No,Rarely,1 to 50,No,Yes,No,Yes,No,Yes,No,SomeWhat Easy,Yes,No,No,No,No,May Be,No,Yes,No
+1136,27,Male,No,Sometimes,More than 1000,No,No,No,No,No,No,Yes,SomeWhat Easy,May Be,No,Yes,Yes,May Be,May Be,No,No,Yes
+1137,25,Male,Yes,Sometimes,1 to 50,Yes,Yes,No,No,No,No,Yes,Very Easy,No,No,Some Of Them,Yes,No,May Be,Yes,No,Yes
+1138,41,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+1139,23,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,No,No,No,No,Don't Know,No,Yes
+1140,21,Male,No,Sometimes,More than 1000,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,Yes
+1141,26,Male,No,Often,1 to 50,No,Yes,No,Yes,No,No,Yes,Very Difficult,No,No,Yes,Yes,Yes,Yes,Don't Know,No,Yes
+1142,29,Male,No,Rarely,More than 1000,No,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,No,No,No,Yes,Don't Know,Yes,No
+1143,28,Male,No,Sometimes,More than 1000,No,No,No,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,No,No,No,No,Don't Know,Yes,No
+1144,27,Female,Yes,Sometimes,More than 1000,No,No,No,Yes,No,No,Yes,Don't Know,May Be,No,No,No,No,Yes,Yes,No,No
+1145,23,Male,No,Never,More than 1000,No,No,No,Yes,Yes,Yes,Yes,SomeWhat Easy,No,No,Yes,Yes,No,Yes,Yes,No,No
+1146,26,Female,Yes,Sometimes,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,No,No,No,No,Don't Know,No,No
+1147,38,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,Don't Know,Don't Know,Don't Know,Very Easy,No,No,Some Of Them,Yes,May Be,Yes,Don't Know,No,Yes
+1148,39,Male,Yes,Sometimes,More than 1000,No,No,No,No,No,No,Yes,Very Easy,May Be,May Be,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+1149,35,Male,Yes,Often,More than 1000,No,No,Yes,Yes,No,Yes,Don't Know,SomeWhat Easy,Yes,No,No,Some Of Them,No,Yes,Don't Know,No,Yes
+1150,32,Male,No,Rarely,Not Applicable,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,Some Of Them,No,May Be,Don't Know,No,No
+1151,32,Male,No,Sometimes,More than 1000,No,Yes,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,Yes,Yes
+1152,26,Male,No,Never,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,Yes,May Be,Some Of Them,No,No,May Be,Don't Know,No,No
+1153,38,Male,Yes,Rarely,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,No,No,Yes
+1154,34,Female,Yes,Rarely,1 to 50,No,No,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,No
+1155,39,Male,Yes,Often,1 to 50,No,No,Don't Know,No,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+1156,32,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,No,No,Don't Know,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,No
+1157,37,Male,No,Never,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Very Easy,Yes,Yes,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+1158,31,Male,Yes,Never,Not Applicable,No,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+1159,30,Male,Yes,Rarely,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Don't Know,No,No,No,No,No,No,Don't Know,No,Yes
+1160,51,Male,No,Never,More than 1000,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,No,No,No,No,No,No,No,No
+1161,29,Male,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Yes,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+1162,31,Male,No,Never,51 to 200,No,Yes,Yes,No,No,Yes,Don't Know,Don't Know,May Be,Yes,Some Of Them,No,No,No,Yes,No,No
+1163,31,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,Yes,No,No,No,No,Don't Know,No,No
+1164,26,Male,Yes,Sometimes,Not Applicable,Yes,Yes,Don't Know,No,No,Don't Know,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,Yes
+1165,46,Female,No,Often,51 to 200,Yes,No,Yes,Yes,No,No,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,May Be,No,No,Yes
+1166,32,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Don't Know,Don't Know,Don't Know,May Be,No,Yes,Yes,No,No,Don't Know,No,No
+1167,29,Male,Yes,Sometimes,1 to 50,No,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1168,34,Male,No,Never,More than 1000,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,Yes,Don't Know,No,No
+1169,26,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,No,Very Difficult,Yes,No,No,No,No,May Be,Yes,No,No
+1170,32,Female,No,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,No,No,Yes
+1171,29,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,May Be,Yes,No,No,No
+1172,30,Male,No,Sometimes,More than 1000,No,No,Yes,No,Yes,Yes,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,No
+1173,40,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,No,Yes,Yes,SomeWhat Easy,No,No,Yes,Yes,No,May Be,Yes,Yes,Yes
+1174,23,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Very Difficult,May Be,No,Yes,Yes,Yes,Yes,No,Yes,Yes
+1175,20,Male,No,Rarely,1 to 50,No,No,No,No,No,No,Don't Know,Very Difficult,Yes,Yes,Some Of Them,No,No,May Be,No,No,No
+1176,38,Male,Yes,Sometimes,Not Applicable,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Don't Know,Yes,No
+1177,26,Female,Yes,Rarely,51 to 200,No,Yes,Yes,No,No,No,Don't Know,Don't Know,May Be,May Be,No,No,No,May Be,No,No,Yes
+1178,29,Male,No,Never,1 to 50,No,Yes,No,No,No,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,Yes,No,Yes,No
+1179,40,Male,No,Sometimes,Not Applicable,Yes,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,May Be,May Be,Don't Know,No,No
+1180,25,Female,No,Sometimes,1 to 50,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Yes,Some Of Them,May Be,No,No,No,Yes
+1181,32,Other,No,Sometimes,1 to 50,No,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,May Be,Some Of Them,No,No,No,No,No,Yes
+1182,38,Male,Yes,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,No,Some Of Them,No,No,May Be,No,Yes,Yes
+1183,72,Female,Yes,Never,201 to 1000,Yes,No,Yes,No,Don't Know,Yes,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,No,Don't Know,Yes,Yes
+1184,35,Female,Yes,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+1185,28,Female,No,Often,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Very Difficult,Yes,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+1186,27,Female,No,Never,51 to 200,No,No,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Yes,No,No
+1187,56,Female,No,Rarely,Not Applicable,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,May Be,May Be,No,No,No,No,Don't Know,No,No
+1188,38,Male,Yes,Sometimes,1 to 50,Yes,Yes,Yes,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+1189,31,Female,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Yes,Very Easy,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+1190,40,Male,Yes,Sometimes,Not Applicable,No,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,No,Some Of Them,No,No,No,Yes,No,Yes
+1191,44,Male,Yes,Sometimes,51 to 200,No,Yes,Yes,Yes,No,Yes,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+1192,34,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,No,Yes,Yes,Yes,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,No
+1193,37,Male,No,Never,1 to 50,Yes,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,Yes,Don't Know,No,No
+1194,38,Male,No,Never,1 to 50,No,Yes,Don't Know,No,Don't Know,Don't Know,Yes,Don't Know,No,No,Some Of Them,Yes,Yes,May Be,No,No,No
+1195,27,Male,No,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,No,No,Some Of Them,Yes,Yes,Yes,Don't Know,No,No
+1196,34,Female,No,Sometimes,201 to 1000,No,No,Yes,Yes,Yes,No,Yes,Don't Know,Yes,Yes,Some Of Them,Some Of Them,No,No,Yes,No,Yes
+1197,35,Female,No,Rarely,Not Applicable,No,Yes,Don't Know,No,No,No,No,Don't Know,May Be,No,Some Of Them,No,No,May Be,No,No,No
+1198,34,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,Yes,May Be,Some Of Them,Yes,No,May Be,No,No,Yes
+1199,32,Male,No,Often,1 to 50,Yes,Yes,Yes,No,No,Don't Know,Don't Know,Very Difficult,Yes,May Be,Some Of Them,No,No,No,Don't Know,No,Yes
+1200,25,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,No
+1201,28,Male,No,Often,51 to 200,Yes,Yes,No,Yes,No,No,Don't Know,Don't Know,Yes,No,No,No,No,May Be,No,No,Yes
+1202,28,Female,No,Rarely,Not Applicable,No,Yes,Yes,No,No,No,Don't Know,SomeWhat Easy,Yes,Yes,Some Of Them,No,No,No,No,Yes,Yes
+1203,31,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,No,Don't Know,No,No,Yes,Yes,No,May Be,Don't Know,No,Yes
+1204,24,Male,No,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,May Be,Don't Know,No,No
+1205,34,Male,Yes,Never,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+1206,32,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,May Be,Don't Know,No,Yes
+1207,34,Male,Yes,Often,1 to 50,Yes,No,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Yes,May Be,Yes,Yes,No,No
+1208,23,Male,No,Sometimes,Not Applicable,No,Yes,No,Yes,No,No,No,Very Easy,May Be,May Be,Some Of Them,Yes,No,No,No,No,Yes
+1209,33,Male,Yes,Often,51 to 200,No,Yes,No,Yes,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,May Be,May Be,Don't Know,Yes,No
+1210,29,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,No,No,No,May Be,No,No,Yes
+1211,24,Male,Yes,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,No,No,No,No,Don't Know,No,No
+1212,45,Male,No,Never,More than 1000,Yes,Yes,Don't Know,No,No,No,Don't Know,Don't Know,Yes,No,Yes,Some Of Them,No,No,No,Yes,No
+1213,34,Female,No,Sometimes,More than 1000,No,No,No,Yes,No,Yes,Yes,SomeWhat Easy,May Be,May Be,Some Of Them,Yes,No,May Be,No,Yes,Yes
+1214,31,Male,No,Sometimes,More than 1000,No,Yes,Don't Know,No,No,No,Don't Know,Very Difficult,Yes,Yes,Some Of Them,No,No,May Be,No,Yes,No
+1215,33,Male,No,Often,1 to 50,Yes,Yes,Yes,Yes,No,No,Yes,Don't Know,May Be,No,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1216,28,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+1217,27,Male,No,Rarely,More than 1000,Yes,No,Don't Know,No,No,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,No
+1218,42,Male,No,Never,1 to 50,No,Yes,No,Yes,No,No,No,SomeWhat Easy,Yes,Yes,Some Of Them,Some Of Them,No,No,No,No,No
+1219,28,Male,No,Sometimes,Not Applicable,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+1220,38,Male,No,Sometimes,More than 1000,Yes,Yes,Yes,No,Yes,Yes,Yes,Very Easy,No,No,Yes,Yes,No,No,Don't Know,No,Yes
+1221,46,Male,Yes,Often,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Some Of Them,No,No,No,No,No,Yes
+1222,46,Male,Yes,Sometimes,51 to 200,Yes,Yes,Don't Know,No,Don't Know,Don't Know,Don't Know,Don't Know,No,No,Some Of Them,Yes,Yes,Yes,Don't Know,No,Yes
+1223,41,Female,No,Rarely,Not Applicable,Yes,Yes,Don't Know,Yes,Don't Know,Yes,No,SomeWhat Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+1224,23,Male,No,Never,1 to 50,No,Yes,Don't Know,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,Some Of Them,No,May Be,Yes,Yes,No
+1225,24,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,Yes,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,May Be,Yes,Yes,Yes
+1226,23,Female,No,Rarely,1 to 50,No,Yes,No,Yes,Yes,No,Don't Know,Don't Know,No,No,Yes,Some Of Them,No,May Be,Don't Know,No,Yes
+1227,39,Male,No,Sometimes,More than 1000,No,No,Yes,No,Yes,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,No,Some Of Them,No,No,Yes,No,No
+1228,32,Female,Yes,Never,More than 1000,No,Yes,Yes,Yes,Don't Know,Yes,Yes,Don't Know,May Be,No,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+1229,25,Male,Yes,Sometimes,1 to 50,No,Yes,Don't Know,Yes,No,No,Don't Know,SomeWhat Easy,Yes,No,Some Of Them,Some Of Them,No,May Be,Don't Know,No,Yes
+1230,39,Male,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Yes,Don't Know,Yes,No,No,No,No,No,Don't Know,No,No
+1231,23,Female,Yes,Sometimes,Not Applicable,No,Yes,No,Yes,No,Yes,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+1232,24,Other,No,Sometimes,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,Don't Know,May Be,May Be,Some Of Them,Some Of Them,No,May Be,Don't Know,Yes,Yes
+1233,25,Male,Yes,Sometimes,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,Very Easy,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes
+1234,23,Male,No,Rarely,Not Applicable,No,Yes,No,Yes,No,No,Don't Know,Don't Know,No,No,Yes,Yes,No,May Be,Don't Know,No,Yes
+1235,24,Other,No,Sometimes,Not Applicable,No,No,Don't Know,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,May Be,Don't Know,No,Yes
+1236,23,Male,No,Often,1 to 50,No,Yes,Yes,Yes,Yes,Don't Know,Don't Know,Don't Know,May Be,No,Yes,Some Of Them,No,No,Don't Know,No,Yes
+1237,60,Male,No,Often,More than 1000,Yes,Yes,Don't Know,No,Yes,Don't Know,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,No,No,May Be,Don't Know,No,Yes
+1238,28,Male,No,Sometimes,1 to 50,No,Yes,No,Yes,No,No,Yes,Don't Know,Yes,May Be,No,No,No,No,No,Yes,No
+1239,28,Male,Yes,Often,More than 1000,No,No,Yes,Yes,Yes,Yes,Yes,SomeWhat Easy,Yes,May Be,Some Of Them,Yes,No,No,No,Yes,Yes
+1240,30,Male,No,Sometimes,201 to 1000,No,Yes,Don't Know,No,No,No,Don't Know,Don't Know,May Be,No,Yes,Yes,May Be,Yes,Don't Know,No,No
+1241,31,Male,Yes,Sometimes,51 to 200,No,Yes,Don't Know,No,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,No,No,No,Don't Know,No,Yes
+1242,31,Male,No,Often,Not Applicable,Yes,Yes,No,No,No,No,Don't Know,SomeWhat Easy,May Be,No,Some Of Them,No,No,No,Don't Know,No,Yes
+1243,28,Male,No,Rarely,1 to 50,No,Yes,Don't Know,No,No,Don't Know,Don't Know,Don't Know,May Be,No,No,No,No,May Be,Don't Know,No,Yes
+1244,43,Female,Yes,Rarely,More than 1000,Yes,Yes,Yes,Yes,No,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,No,No,Don't Know,No,Yes
+1245,32,Female,No,Sometimes,More than 1000,No,No,No,No,No,Don't Know,Don't Know,Don't Know,May Be,No,Some Of Them,Yes,No,Yes,No,No,No
+1246,22,Male,Yes,Often,51 to 200,No,No,Yes,Yes,Yes,Yes,Yes,Don't Know,May Be,May Be,No,Yes,No,May Be,Don't Know,Yes,Yes
+1247,32,Male,No,Never,51 to 200,No,Yes,Yes,No,Don't Know,Yes,Don't Know,SomeWhat Easy,No,No,No,Some Of Them,May Be,Yes,Don't Know,No,No
+1248,36,Male,No,Often,Not Applicable,No,Yes,No,No,No,No,No,Very Difficult,Yes,No,Some Of Them,No,No,May Be,Don't Know,Yes,Yes
+1249,41,Female,Yes,Sometimes,1 to 50,No,Yes,Yes,No,No,Don't Know,Don't Know,Don't Know,Yes,May Be,No,No,No,No,Don't Know,No,Yes
+1250,30,Male,Yes,Sometimes,1 to 50,No,Yes,Yes,Yes,Don't Know,No,Yes,Very Easy,No,No,Yes,Yes,May Be,May Be,Yes,No,Yes
+1251,30,Male,Yes,Often,1 to 50,No,Yes,Yes,No,Yes,Yes,Don't Know,Don't Know,No,No,Some Of Them,Yes,May Be,May Be,Yes,No,Yes
+1252,36,Male,Yes,Often,51 to 200,No,No,No,Yes,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Yes,No,Yes,Yes,No,Yes
+1253,29,Male,Yes,Sometimes,51 to 200,Yes,Yes,Yes,Yes,Yes,No,Yes,Don't Know,Yes,No,Some Of Them,No,No,May Be,No,No,Yes
+1254,36,Male,Yes,Rarely,More than 1000,No,No,Don't Know,No,Yes,Yes,Don't Know,SomeWhat Easy,May Be,May Be,Some Of Them,Some Of Them,No,No,Don't Know,No,No
+1255,26,Male,No,Sometimes,1 to 50,No,Yes,No,No,No,No,Don't Know,SomeWhat Easy,No,No,Some Of Them,Some Of Them,No,No,Don't Know,No,Yes
+1256,32,Male,Yes,Often,1 to 50,Yes,Yes,Yes,Yes,No,No,Yes,SomeWhat Easy,No,No,Some Of Them,Yes,No,No,Yes,No,Yes
+1257,34,Male,Yes,Sometimes,More than 1000,No,Yes,Yes,Yes,No,No,Don't Know,SomeWhat Easy,Yes,Yes,No,No,No,No,No,No,Yes
+1258,46,Female,No,Sometimes,51 to 200,Yes,Yes,No,Yes,No,No,Don't Know,Don't Know,Yes,No,No,No,No,No,No,No,No
+1259,25,Male,Yes,Sometimes,1 to 50,No,No,Yes,Yes,No,No,Yes,Don't Know,May Be,No,Some Of Them,No,No,No,Don't Know,No,Yes

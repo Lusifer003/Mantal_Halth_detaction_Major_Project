@@ -1,0 +1,266 @@
+/* *{
+	background-image:url(https://neurosciencenews.com/files/2023/08/pain-mental-health-neuroscuece.jpg);
+	background-position: center;
+	background-attachment: fixed;
+	background-size: cover;
+} */
+.main button:active {
+	background-color: #08529c;
+	box-shadow: 0 5px #666;
+	transform: translateY(4px);
+}
+
+.buttons {
+	padding: 15px 25px;
+	font-size: 24px;
+	text-align: center;
+	cursor: pointer;
+	outline: none;
+	color: #fff;
+	background-color: #05386b;
+	border: none;
+	border-radius: 25px;
+	/* box-shadow: 0 9px #999; */
+}
+
+.buttons:hover {
+	background-color: #08529c;
+	font-weight: bold;
+	font-size: 26px;
+	box-shadow: 10px 8px 15px rgba(60, 112, 67, 0.493);
+	transition: all 0.2s ease-in-out;
+	color:#f5f106;
+}
+
+.buttons:active {
+	background-color: #08529c;
+	box-shadow: 0 5px #666;
+	transform: translateY(4px);
+}
+
+.footers {
+	position: relative;
+	margin-top: 25px;
+	padding: 0.5rem;
+	bottom: 0;
+	width: 100% auto;
+	background-color: #05386b;
+	color: #fff;
+}
+
+.stylings {
+	width: 100vw;
+	height: 90vh;
+	background-color: #5cdb95;
+}
+
+/* .stylings .blob {
+	position: fixed;
+	left: 0;
+	bottom: 0;
+} */
+.userdetail {
+	position: absolute;
+	z-index: 2;
+	top: 15%;
+	font-family: "Poppins", sans-serif;
+	width: 50%;
+	border-radius: 25px;
+	background-color: #edf5e1;
+	left: 24%;
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	text-align: left;
+	justify-content: flex-start;
+	/* add glass effect */
+	/* background :linear-gradient(135deg, rgb(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blue(10px);
+    -webkit-backdrop-filter: blue(10px);
+    border:1px solid rgba(255, 255, 255, 0.18); */
+	
+	border:none;
+}
+
+.userdetails {
+	position: absolute;
+	/* top: 0; */
+	z-index: 2;
+	width: 50%;
+	font-family: "Poppins", sans-serif;
+	background-color: #edf5e1;
+	left: 24%;
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	justify-content: flex-start;
+	border-radius: 2rem;
+}
+
+.userdetail:hover{
+	/* padding: 40px; */
+	padding: 40px 40px;
+	/* box-shadow: 10px 8px 20px rgba(60, 112, 67, 0.493); */
+	box-shadow: -15px -15px 15px rgb(255, 255, 255,0.2), 15px 15px 15px rgb(0, 0, 0,0.1); 
+	transition: all 0.3s ease-in-out;
+}
+
+.userdetail TextField {
+	float: left;
+}
+
+.userdetail FormLabel {
+	float: left;
+}
+
+.userdetail Button {
+	background-color: #054f99;
+	color: #edf5e1;
+	float: right;
+	height: 2.5rem; 
+	width: 6rem;
+	transition: all 0.2s ease-in-out;
+	/* adding height ,width ,and box-shadow  */
+}
+
+.userdetail Button:hover {
+	background-color: #05386b;
+	color:#f5f106;
+	font-weight: bold;
+	height: 2.9rem;
+	width: 6.2rem;
+	/* box-shadow: 0 4px 6px -1px rgb(0, 0, 0, 0.5); */
+	box-shadow: 10px 8px 20px rgba(60, 112, 67, 0.493);
+	/* i add the height , width and box-shadow in this css file  */
+}
+
+.userdetail .leftBtn {
+	float: left;
+	border-radius: 15px;
+}
+
+.userdetail .rightBtn {
+	float: right;
+	border-radius: 15px;
+}
+
+.userdetails Button {
+	background-color: #054f99;
+	color: #edf5e1;
+}
+
+.userdetails Button:hover {
+	background-color: #05386b;
+}
+
+.userdetails .leftBtn {
+	float: left;
+	border-radius: 15px;
+}
+
+.userdetails .submitBtn {
+	float: right;
+	border-radius: 15px;
+	background-color: red;
+	transition: 1s;
+}
+
+.userdetails .submitBtn:hover {
+	background-color: green;
+}
+
+.credit-link {
+	float: right;
+	color: #95cf98;
+	font-size: 21px;
+	text-decoration: none;
+	margin-top: -1.8rem;
+	width: auto;
+}
+
+.credit-link:hover{
+	font-size: 23px;
+	color:#f5f106;
+	font-weight: bold;
+	transition: all 0.3s ease-in-out;
+}
+
+.credits-container {
+	width: auto;
+	height: 73.5vh;
+	padding-top: 9.5rem;
+	padding-left: 35.5%;
+	background: #ececd2;
+}
+
+.credit-inner-container {
+	/* width: 27.5vw; */
+	width: 600px;
+	height: 500px;
+	border-radius: 60px;
+	border-style: inset;
+	box-shadow: 7px 7px rgba(60, 112, 67, 0.493);
+	padding: 16px;
+	padding-top: 4rem;
+	padding-bottom: 3.3rem;
+	align-items: center;
+	position: relative;
+	text-align: center;
+	background: #a0a798;
+  }
+
+.credit-inner-container:hover{
+	transition: all 0.3s ease-in-out;
+	box-shadow: 15px 15px 15px rgba(60, 112, 67, 0.493);
+	padding: 60px 30px;
+}
+
+.credit-inner-container img {
+	max-width: 45%;
+	transition: all 0.25s ease-in-out;
+	display: inline-block;
+	padding: 12px 0;
+  }
+
+.credit-inner-container img:hover {
+	transform: scale(1.17);
+}
+
+.resultdetail {
+	position: absolute;
+	z-index: 2;
+	top: 15%;
+	font-family: 'Poppins', sans-serif;
+	width: 50%;
+	border-radius: 15px;
+	background-color: #edf5e1;
+	left: 24%;
+	padding: 1%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	height: 30%;
+	justify-content: space-evenly;
+}
+
+.resultdetail Button {
+	background-color: #054f99;
+	color: #edf5e1;
+}
+
+.resultdetail .redoBtn {
+	float: left;
+	border-radius: 15px;
+}
+
+.resultdetail .helpBtn {
+	float: right;
+	border-radius: 15px;
+}
+
+.resultdetail Button:hover {
+	background-color: #043363;
+}
+
