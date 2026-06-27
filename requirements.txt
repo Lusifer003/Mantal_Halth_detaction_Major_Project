@@ -1,0 +1,28 @@
+click==8.0.3
+colorama==0.4.4
+contourpy==1.1.0
+cycler==0.11.0
+Flask==2.0.2
+Flask-Cors==4.0.0
+fonttools==4.40.0
+gunicorn==20.1.0
+itsdangerous==2.0.1
+Jinja2==3.0.3
+joblib==1.3.1 // update to latest version.
+kiwisolver==1.4.4
+MarkupSafe==2.0.1
+matplotlib==3.7.2
+numpy==1.25.1 // update to latest version.
+packaging==23.1
+pandas==2.0.3 // update to latest version.
+pip install pyarrow
+Pillow==10.0.0
+pyparsing==3.0.9
+python-dateutil==2.8.2
+pytz==2023.3
+scikit-learn==1.3.0 // update to latest version.
+scipy==1.11.1 // update to latest version.
+six==1.16.0
+threadpoolctl==3.1.0
+tzdata==2023.3
+Werkzeug==2.0.3
